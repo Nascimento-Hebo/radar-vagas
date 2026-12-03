@@ -1,14 +1,14 @@
 {
-  "atualizadoEm": "2026-12-02T07:58:41.445Z",
-  "dataRodada": "2026-12-02",
+  "atualizadoEm": "2026-12-03T12:35:59.202Z",
+  "dataRodada": "2026-12-03",
   "totais": {
-    "abertas": 241,
-    "novas": 33,
-    "encerradas": 13,
+    "abertas": 246,
+    "novas": 35,
+    "encerradas": 29,
     "porArea": {
-      "Front-end": 17,
-      "Full-stack": 96,
-      "Back-end": 128
+      "Front-end": 15,
+      "Full-stack": 94,
+      "Back-end": 137
     }
   },
   "vagas": [
@@ -48,7 +48,107 @@
       "repeticoes": 1,
       "prioridade": 7,
       "encontradaEm": "2026-11-08",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-170294",
+      "titulo": "Desenvolvedor Backend Pleno",
+      "empresa": "Giro.Tech",
+      "area": "Back-end",
+      "nivel": "Júnior/Pleno/Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Spring",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/170294",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-06",
+      "repeticoes": 1,
+      "prioridade": 6,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-170292",
+      "titulo": "Desenvolvedor Backend Sênior",
+      "empresa": "Giro.Tech",
+      "area": "Back-end",
+      "nivel": "Júnior/Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Spring",
+        "AWS"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/170292",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-06",
+      "repeticoes": 1,
+      "prioridade": 6,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174691",
+      "titulo": "Analista de Sistemas Java - Júnior",
+      "empresa": "CTC",
+      "area": "Back-end",
+      "nivel": "Júnior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174691",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 5,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174685",
+      "titulo": "Desenvolvedor Backend",
+      "empresa": "Jump",
+      "area": "Back-end",
+      "nivel": "Júnior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174685",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 5,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -75,7 +175,7 @@
       "repeticoes": 2,
       "prioridade": 5,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -113,7 +213,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -137,7 +237,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -168,7 +268,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -199,7 +299,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -230,7 +330,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -261,7 +361,46 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-05",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174656",
+      "titulo": "Desenvolvedor Fullstack Pleno",
+      "empresa": "HubXP",
+      "area": "Full-stack",
+      "nivel": "Pleno",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "MongoDB",
+        "AWS",
+        "Git"
+      ],
+      "requisitos": [
+        "Experiência sólida com TypeScript.",
+        "Domínio de React e Next.js.",
+        "Experiência sólida com Node.js.",
+        "Experiência com desenvolvimento de APIs.",
+        "Conhecimento de arquitetura de aplicações.",
+        "Experiência com AWS.",
+        "Experiência com MongoDB/Mongoose.",
+        "Conhecimento de Redis."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174656",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 4,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -285,7 +424,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -313,7 +452,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -345,7 +484,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -382,7 +521,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -407,7 +546,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -442,7 +581,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -469,7 +608,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -500,7 +639,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -521,7 +660,112 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12803323",
+      "titulo": "Desenvolvedor Backend Pleno",
+      "empresa": "GIRO.TECH - Tecnologia para originação e distribuição de crédito.",
+      "area": "Back-end",
+      "nivel": "Pleno",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "Java",
+        "Spring",
+        "Python",
+        "Docker",
+        "AWS",
+        "Git",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTI4MDMzMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-11-06",
+      "prazo": "2026-12-18",
+      "repeticoes": 1,
+      "prioridade": 4,
+      "encontradaEm": "2026-11-07",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174599",
+      "titulo": "Pessoa Desenvolvedora Java Camunda Sênior",
+      "empresa": "Zallpy Digital",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT ou PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174599",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174581",
+      "titulo": "Arquiteta de Software Java Sênior",
+      "empresa": "Zallpy Digital",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT ou PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Spring"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174581",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174576",
+      "titulo": "SR Backend Engineer Golang – Colombia, Peru & Chile",
+      "empresa": "Zallpy Digital",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT ou PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Go",
+        "SQL",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174576",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -551,85 +795,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12955735",
-      "titulo": "Desenvolvedor Full Stack Java/React - Sênior",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "React",
-        "Java",
-        "Docker",
-        "AWS",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTU3MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-30",
-      "prazo": "2027-01-26",
-      "repeticoes": 6,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174385",
-      "titulo": "Desenvolvedor Full Stack Java/React - Sênior",
-      "empresa": "Grupo FCamara",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Java",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174385",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-30",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174384",
-      "titulo": "Desenvolvedor Full Stack Java/React",
-      "empresa": "Grupo FCamara",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Java",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174384",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-30",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -652,7 +818,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -678,7 +844,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -703,32 +869,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174087",
-      "titulo": "Desenvolvedor Full Stack Java Sênior | Spring Boot | Angular",
-      "empresa": "Extreme Digital Solutions",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Angular",
-        "Java",
-        "Spring"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174087",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -757,36 +898,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12838079",
-      "titulo": "DESENVOLVEDOR JAVA SR",
-      "empresa": "Globalweb",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "Angular",
-        "HTML/CSS",
-        "Java",
-        "SQL",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MzgwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-20",
-      "prazo": "2027-01-03",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -818,7 +930,7 @@
       "repeticoes": 2,
       "prioridade": 3,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -846,7 +958,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -875,7 +987,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -900,7 +1012,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -931,7 +1043,34 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12803588",
+      "titulo": "Desenvolvedor Backend Sênior",
+      "empresa": "GIRO.TECH - Tecnologia para originação e distribuição de crédito.",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "Java",
+        "Spring",
+        "Python",
+        "AWS"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTI4MDM1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-11-06",
+      "prazo": "2026-12-18",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-11-07",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -962,7 +1101,7 @@
       "repeticoes": 2,
       "prioridade": 3,
       "encontradaEm": "2026-11-03",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -994,7 +1133,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-10-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1019,7 +1158,275 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174818",
+      "titulo": "Work From Home Full Stack Developer (.NET & Bot Framework)",
+      "empresa": "BairesDev",
+      "area": "Full-stack",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        ".NET",
+        "C#",
+        "SQL",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174818",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-03",
+      "repeticoes": 3,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174802",
+      "titulo": "Work From Home Backend Engineer (Golang & Kafka)",
+      "empresa": "BairesDev",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Go"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174802",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-03",
+      "repeticoes": 2,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174807",
+      "titulo": "Work From Home C++ Developer (C#, SQL Server)",
+      "empresa": "BairesDev",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "C#",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174807",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-03",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12974098",
+      "titulo": "Desenvolvedor(a) Backend .NET - Pleno",
+      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+      "area": "Back-end",
+      "nivel": "Pleno",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        ".NET",
+        "C#",
+        "SQL",
+        "Docker",
+        "AWS",
+        "Git",
+        "GraphQL",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQwOTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-02",
+      "prazo": "2027-01-31",
+      "repeticoes": 4,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12970543",
+      "titulo": "Desenvolvedor .Net Bilíngue Pleno",
+      "empresa": "ADMINISTRADOR DE REDES",
+      "area": "Back-end",
+      "nivel": "Pleno",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "React",
+        ".NET",
+        "C#",
+        "SQL",
+        "MongoDB",
+        "Git",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://vagasstefanini.gupy.io/job/eyJqb2JJZCI6MTI5NzA1NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-02",
+      "prazo": "2027-01-30",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174750",
+      "titulo": "Desenvolvedor(a) FullStack (C#, .NET e Angular) Pleno",
+      "empresa": "Deloitte",
+      "area": "Full-stack",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Angular",
+        ".NET",
+        "C#",
+        "SQL",
+        "Docker",
+        "AWS",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174750",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174699",
+      "titulo": "Analista Desenvolvedor ADVPL",
+      "empresa": "Grupo Supero",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "AWS",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174699",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174683",
+      "titulo": "Desenvolvedor(a) Full Stack Pleno [.NET e Angular]",
+      "empresa": "ed",
+      "area": "Full-stack",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Angular",
+        "TypeScript",
+        ".NET",
+        "C#",
+        "SQL",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174683",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174682",
+      "titulo": "Software Operations Engineer",
+      "empresa": "CCBill",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174682",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174622",
+      "titulo": "Video Game Developer",
+      "empresa": "Pavago",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "C#",
+        "Git"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174622",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1047,7 +1454,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1072,7 +1479,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1096,7 +1503,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1123,7 +1530,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1150,7 +1557,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1189,7 +1596,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1212,30 +1619,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174445",
-      "titulo": "Pessoa Desenvolvedora Back-End Pleno",
-      "empresa": "ideen",
-      "area": "Back-end",
-      "nivel": "Pleno",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Java"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174445",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-12-01",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1265,7 +1649,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1302,7 +1686,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1332,7 +1716,7 @@
       "repeticoes": 4,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1362,7 +1746,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1388,7 +1772,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1413,7 +1797,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1437,7 +1821,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1463,7 +1847,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1486,7 +1870,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1513,7 +1897,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1547,7 +1931,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1586,7 +1970,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1610,7 +1994,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1641,28 +2025,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174086",
-      "titulo": "Pessoa Desenvolvedora Fullstack Pleno",
-      "empresa": "Suflex",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174086",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1686,7 +2049,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1719,7 +2082,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1755,7 +2118,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1790,7 +2153,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1825,132 +2188,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174008",
-      "titulo": "Master Backend Developer (Kotlin/Java), Brasil",
-      "empresa": "CI&T",
-      "area": "Back-end",
-      "nivel": "Pleno",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "JavaScript",
-        "Node.js",
-        "Java",
-        "Spring",
-        "SQL",
-        "Docker",
-        "AWS",
-        "Git"
-      ],
-      "requisitos": [
-        "Vasta experiência e fluência em linguagens orientadas a objeto, especialmente Java e Kotlin.",
-        "Domínio comprovado de arquitetura de microsserviços.",
-        "Profundo conhecimento e aplicação prática de TDD, DDD, Clean Code e Arquitetura Hexagonal.",
-        "Sólida experiência com bancos de dados SQL.",
-        "Experiência em todo o ciclo de vida de desenvolvimento em ambientes ágeis (Scrum/Kanban).",
-        "Habilidade de solucionar problemas complexos e comunicar soluções de forma clara para times técnicos e não técnicos.",
-        "Domínio de GIT e Git Flow.",
-        "Interesse genuíno e vivência prática no uso de ferramentas de IA generativa e fluxos agênticos aplicados ao desenvolvimento de software (ex: Claude Code, GitHub Copilot ou similares)."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174008",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174004",
-      "titulo": "Arquiteto de Software",
-      "empresa": "HRin Gestão de Pessoas",
-      "area": "Full-stack",
-      "nivel": "Não informado",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Angular",
-        "Vue",
-        "Java",
-        ".NET",
-        "AWS"
-      ],
-      "requisitos": [
-        "Mínimo de 7 anos de experiência comprovada na área de sistemas, com atuação como Analista de Sistemas, Programador de Sistemas ou Desenvolvedor de Sistemas.",
-        "Graduação completa em Ciência da Computação, Engenharia de Software, Engenharia da Computação, Sistemas de Informação ou áreas correlatas.",
-        "Alternativamente, graduação em qualquer área, acrescida de pós-graduação em Arquitetura de Software ou Engenharia de Software, com carga horária mínima de 360 horas.",
-        "Experiência com desenvolvimento de soluções escaláveis em AWS e/ou Azure.",
-        "Conhecimento em Clean Architecture, Hexagonal Architecture, Onion Architecture e Domain-Driven Design (DDD).",
-        "Experiência com desenvolvimento de APIs, sistemas de mensageria, containers e práticas de CI/CD.",
-        "Sólida atuação com Java ou .NET.",
-        "Experiência com React, Angular ou Vue."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174004",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-173991",
-      "titulo": "Work From Home Full-Stack Engineer (Vue.js, Python)",
-      "empresa": "BairesDev",
-      "area": "Full-stack",
-      "nivel": "Não informado",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Vue",
-        "JavaScript",
-        "Python"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/173991",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-173955",
-      "titulo": "Work From Home Data Analyst (Spark & Python)",
-      "empresa": "BairesDev",
-      "area": "Back-end",
-      "nivel": "Não informado",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Python",
-        "SQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/173955",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 4,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -1978,7 +2216,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2003,7 +2241,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2031,7 +2269,7 @@
       "repeticoes": 3,
       "prioridade": 2,
       "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2055,7 +2293,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2082,7 +2320,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2110,7 +2348,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2141,7 +2379,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2172,7 +2410,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2195,7 +2433,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2216,7 +2454,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2240,7 +2478,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2269,7 +2507,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2300,7 +2538,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2328,7 +2566,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2358,7 +2596,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2385,7 +2623,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2416,7 +2654,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2446,7 +2684,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2477,7 +2715,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-04",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2507,7 +2745,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2538,7 +2776,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-10-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2569,7 +2807,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2600,7 +2838,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-10-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2624,7 +2862,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2652,7 +2890,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2691,7 +2929,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2721,7 +2959,352 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-167034",
+      "titulo": "Python Developer - Remote in Brazil",
+      "empresa": "Anyone AI",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "Python",
+        "C#",
+        "Go",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/167034",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-10-19",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12967256",
+      "titulo": "Desenvolvedor Front-end React Native Sr",
+      "empresa": "Stefanini Group",
+      "area": "Front-end",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NjcyNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-02",
+      "prazo": "2027-01-30",
+      "repeticoes": 2,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12955914",
+      "titulo": "DESENVOLVEDOR FULL STACK SR",
+      "empresa": "Stefanini Group",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Híbrido",
+      "local": "Belo Horizonte - Minas Gerais",
+      "stack": [
+        "React",
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Java",
+        "Spring",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5NTU5MTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-02",
+      "prazo": "2027-01-26",
+      "repeticoes": 5,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12973839",
+      "titulo": "Pessoa Desenvolvedora Back-End Sênior",
+      "empresa": "Caju",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "Java",
+        "C#",
+        "SQL",
+        "Docker",
+        "AWS",
+        "APIs REST",
+        "GraphQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NzM4MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-02",
+      "prazo": "2027-01-31",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174773",
+      "titulo": "Desenvolvedor Fullstack Sênior",
+      "empresa": "Grupo SysMap",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Angular",
+        "Vue",
+        "JavaScript",
+        "Node.js",
+        "Java",
+        "Python",
+        ".NET"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174773",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174763",
+      "titulo": "Analista de Sistemas Sênior Java",
+      "empresa": "Riachuelo",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Spring"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174763",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174751",
+      "titulo": "Desenvolvedor(a) Fullstack Sênior - .NET, Python e IA Generativa",
+      "empresa": "Objective",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Angular",
+        "Python",
+        ".NET",
+        "C#"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174751",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174673",
+      "titulo": "Software Engineer",
+      "empresa": "Hire With Near",
+      "area": "Full-stack",
+      "nivel": "Pleno/Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Python",
+        "AWS"
+      ],
+      "requisitos": [
+        "Experience at a U.S. startup or company; YC experience is a bonus, not a requirement.",
+        "Full-stack experience, product integrations or prior work with production agent platforms.",
+        "Interest in real-world AI evaluations, frontier models and longer-term leadership growth.",
+        "Senior: $6,500–$7,000 USD/month ; Mid-Level: around $5,000 USD/month . These are discussed budget guides, not finalized individual offers.",
+        "US Holidays + 10 days of PTO",
+        "Work remotely from anywhere in Latin America. Candidates may use their own equipment; corporate accounts will be provided for work systems."
+      ],
+      "salario": "US$ 5.000 a 7.000",
+      "link": "https://remotar.com.br/job/174673",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174671",
+      "titulo": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - LATAM",
+      "empresa": "Truelogic Software",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "SQL"
+      ],
+      "requisitos": [
+        "Experience with Infrastructure as Code , particularly Terraform or Pulumi.",
+        "Experience with observability and distributed tracing , including Datadog or OpenTelemetry.",
+        "Experience working in regulated or compliance-heavy environments , such as SOC 2 or PCI-DSS.",
+        "Experience with property-based testing , such as fast-check, for complex business logic.",
+        "Experience optimizing systems for high transaction volumes and large-scale workloads .",
+        "Previous experience mentoring engineers or leading technical initiatives.",
+        "100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection.",
+        "Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174671",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174663",
+      "titulo": "Senior Full Stack Engineer (.Net - Support & Observability Focus) - Fully Remote",
+      "empresa": "CoverGo",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Vue",
+        "JavaScript",
+        "Node.js",
+        "Java",
+        ".NET",
+        "Go",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174663",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174582",
+      "titulo": "Desenvolvedor Sênior",
+      "empresa": "Magalu Cloud",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Spring"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174582",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174595",
+      "titulo": "Engenheiro de IA Sênior",
+      "empresa": "Premiersoft",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Python",
+        "Ruby",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174595",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2760,7 +3343,7 @@
       "repeticoes": 3,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2783,7 +3366,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2813,7 +3396,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2839,7 +3422,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2863,7 +3446,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2896,7 +3479,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2933,7 +3516,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2959,7 +3542,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -2990,7 +3573,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3019,37 +3602,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12959415",
-      "titulo": "Desenvolvedor(a) Back end .Net Sênior",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT ou PJ",
-      "modelo": "Híbrido",
-      "local": "São Paulo - São Paulo",
-      "stack": [
-        ".NET",
-        "C#",
-        "SQL",
-        "MongoDB",
-        "Docker",
-        "AWS",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTk0MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-30",
-      "prazo": "2027-01-29",
-      "repeticoes": 2,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3076,7 +3629,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3105,7 +3658,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3131,7 +3684,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3154,7 +3707,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3190,7 +3743,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3217,7 +3770,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3245,7 +3798,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3270,7 +3823,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3309,7 +3862,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3348,7 +3901,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3381,7 +3934,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3413,30 +3966,28 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
-      "id": "remotar-174285",
-      "titulo": "Desenvolvedor(a) .NET Sênior",
-      "empresa": "NAVA",
+      "id": "remotar-174288",
+      "titulo": "Pessoa Desenvolvedora Sênior (Back-End)",
+      "empresa": "Quality Digital",
       "area": "Back-end",
       "nivel": "Sênior",
-      "regime": "Não informado",
+      "regime": "CLT",
       "modelo": "Remoto",
       "local": "Remoto (Brasil)",
-      "stack": [
-        ".NET"
-      ],
+      "stack": [],
       "requisitos": [],
       "salario": "",
-      "link": "https://remotar.com.br/job/174285",
+      "link": "https://remotar.com.br/job/174288",
       "fonte": "Remotar",
       "publicadaEm": "2026-11-30",
       "repeticoes": 1,
       "prioridade": 1,
-      "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3459,7 +4010,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3498,7 +4049,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3535,7 +4086,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3568,7 +4119,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3591,7 +4142,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3630,7 +4181,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3654,7 +4205,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3683,28 +4234,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174186",
-      "titulo": "Engineering Manager - Frontend - Consumer",
-      "empresa": "Kraken Digital Asset Exchange",
-      "area": "Front-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174186",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-28",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3734,7 +4264,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3765,7 +4295,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3795,7 +4325,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3818,33 +4348,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174128",
-      "titulo": "Desenvolvedor Java/Python Sênior",
-      "empresa": "NAVA",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Java",
-        "Python",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174128",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3879,7 +4383,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3915,7 +4419,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -3950,428 +4454,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174092",
-      "titulo": "Desenvolvedor Backend .NET Sênior",
-      "empresa": "Deal Group",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        ".NET"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174092",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174076",
-      "titulo": "Pessoa Desenvolvedora Front End",
-      "empresa": "ideen",
-      "area": "Front-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Angular",
-        "Tailwind",
-        "APIs REST",
-        "GraphQL",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174076",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174065",
-      "titulo": "Semi-Senior Full-stack Engineer - Technology",
-      "empresa": "Truelogic Software",
-      "area": "Full-stack",
-      "nivel": "Pleno/Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "JavaScript",
-        "HTML/CSS",
-        ".NET",
-        "C#",
-        "AWS",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174065",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174064",
-      "titulo": "Head of Engineering (TypeScript / React / GCP / AI), Supply Chain Operations",
-      "empresa": "Sierra Studio",
-      "area": "Front-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "SQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174064",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174063",
-      "titulo": "Senior .NET Developer",
-      "empresa": "Somnio Software",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Freela",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        ".NET",
-        "C#",
-        "SQL",
-        "Docker",
-        "AWS",
-        "Git",
-        "APIs REST"
-      ],
-      "requisitos": [
-        "Solid experience as a .NET developer (C#, .NET / .NET Core), at a senior level.",
-        "Experience building and consuming RESTful APIs.",
-        "Experience with relational databases (SQL Server or similar) and an ORM such as Entity Framework.",
-        "Good knowledge of software design principles, testing and version control with Git.",
-        "Ability to work autonomously in a remote, distributed team.",
-        "Intermediate English (spoken and written), to communicate with the client.",
-        "Experience with cloud platforms (Azure or AWS) and CI/CD pipelines.",
-        "Experience with microservices, messaging or containers (Docker)."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174063",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174062",
-      "titulo": "Senior Developer (Python/React/AI), Brazil",
-      "empresa": "CI&T",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Java",
-        "Python",
-        ".NET",
-        "Ruby",
-        "Git",
-        "Testes"
-      ],
-      "requisitos": [
-        "Seniority & AI Track Record: Senior-level AI Engineer with a solid track record delivering AI-powered applications to production.",
-        "Backend (Python): Strong backend experience in Python, including APIs, services, and data processing pipelines.",
-        "Frontend (React): Strong frontend experience in React, building responsive, component-driven, and production-ready interfaces.",
-        "LLM Applications: Hands-on experience building LLM-powered applications, covering prompt and context engineering, RAG, tool orchestration, and multi-agent designs.",
-        "Vector Databases & Data Pipelines: Experience with vector databases and context data pipelines for feeding agentic and AI systems with reliable, high-quality inputs.",
-        "AI Evals & Red Teaming: Experience evaluating probabilistic behavior with evals and tests, and awareness of AI red teaming practices (hallucinations, prompt injections, data leaks).",
-        "Agentic Development: Experience using AI coding agents and building custom agents, skills, or commands to accelerate delivery and promote team-level reuse.",
-        "Software Engineering Fundamentals: Solid command of microservices, event-driven systems, CI/CD pipelines, TDD, and observability practices."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174062",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174060",
-      "titulo": "Senior Backend Engineer - LATAM",
-      "empresa": "TrashLab",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "SQL",
-        "Docker",
-        "AWS"
-      ],
-      "requisitos": [
-        "Experience with AWS, Docker, and CI/CD.",
-        "Experience building AI-powered products.",
-        "Strong product mindset and ability to turn ambiguous problems into practical solutions.",
-        "Fully remote within LATAM.",
-        "Full-time engagement.",
-        "Must overlap with Pacific Time."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174060",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174059",
-      "titulo": "Senior Backend Modernization Engineer (.NET)",
-      "empresa": "Nortal",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Angular",
-        "Vue",
-        "JavaScript",
-        "Express",
-        "Python",
-        ".NET",
-        "SQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174059",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174031",
-      "titulo": "Engenheiro de Software Nível II",
-      "empresa": "Geekhunter",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "Python",
-        "Ruby",
-        "SQL",
-        "AWS",
-        "Testes"
-      ],
-      "requisitos": [
-        "5+ anos de experiência na carreira",
-        "Inglês avançado",
-        "Node.js",
-        "Redis",
-        "Python",
-        "JavaScript",
-        "PostgreSQL",
-        "RabbitMQ"
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174031",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174030",
-      "titulo": "Desenvolvedor(a) Back-end Java/Python Sênior",
-      "empresa": "Geekhunter",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "JavaScript",
-        "Node.js",
-        "Java",
-        "Spring",
-        "Python",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [
-        "5+ anos de experiência na carreira",
-        "Integração com APIs REST e SOAP",
-        "Java",
-        "Python",
-        "Spring Boot e Node.js",
-        "Conhecimento/Experiência no segmento financeiro",
-        "Desenvolver, manter e evoluir aplicações back-end utilizando Java, Python e seus respectivos frameworks.",
-        "Desenvolver, documentar, consumir e integrar APIs REST."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174030",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174025",
-      "titulo": "Remote Contractor - Senior Full-Stack TypeScript Developer",
-      "empresa": "Stack Builders",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "HTML/CSS",
-        "Tailwind",
-        "Python",
-        "SQL",
-        "AWS"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174025",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174012",
-      "titulo": "Sênior Java Developer, Brasil",
-      "empresa": "CI&T",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Java",
-        "Spring",
-        "AWS"
-      ],
-      "requisitos": [
-        "AWS (EKS, ECR).",
-        "Padrões de arquitetura do setor financeiro (ex.: BIAN).",
-        "Compliance e trilhas de auditoria no setor financeiro.",
-        "Integração com bancos de dados relacionais e NoSQL.",
-        "Certificações AWS: AWS Certified Developer – Associate e/ou AWS Certified Solutions Architect – Associate.\"",
-        "#MidLevel",
-        "- Plano de saúde e odontológico;",
-        "- Vale alimentação e refeição;"
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174012",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174003",
-      "titulo": "Pessoa Desenvolvedora Full Stack - Sênior",
-      "empresa": "Mollica IT",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Angular",
-        "Vue",
-        "Java",
-        ".NET",
-        "AWS"
-      ],
-      "requisitos": [
-        "Experiência com Java ou .NET;",
-        "Conhecimento em frameworks Front-end: React, Angular ou Vue;",
-        "Experiência com bancos de dados relacionais e NoSQL;",
-        "Vivência profissional como Arquiteto(a) de Software , Desenvolvedor(a) ou Analista de Sistemas ;",
-        "Conhecimento em arquiteturas Clean, Hexagonal, Onion e DDD ;",
-        "Domínio em APIs, mensageria, containers e práticas de CI/CD;",
-        "Graduação na área de Tecnologia ou formação equivalente , com pós-graduação em Arquitetura ou Engenharia de Software.",
-        "Certificações técnicas na área de atuação."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174003",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-27",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4399,7 +4482,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4428,7 +4511,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4459,7 +4542,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4493,7 +4576,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4527,7 +4610,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4553,7 +4636,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4587,38 +4670,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12901708",
-      "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
-      "empresa": "Quality Digital",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "JavaScript",
-        "HTML/CSS",
-        ".NET",
-        "C#",
-        "SQL",
-        "Git",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-19",
-      "prazo": "2027-01-16",
-      "repeticoes": 2,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4641,7 +4693,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4665,7 +4717,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4690,7 +4742,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-17",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4719,7 +4771,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4745,7 +4797,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4774,7 +4826,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-11",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4805,7 +4857,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-07",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4832,7 +4884,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4868,7 +4920,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4898,37 +4950,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-04",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12835381",
-      "titulo": "DESENVOLVEDOR FULL STACK SR",
-      "empresa": "Stefanini Group",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "Angular",
-        "HTML/CSS",
-        "Java",
-        "Spring",
-        "SQL",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI4MzUzODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-04",
-      "prazo": "2027-01-03",
-      "repeticoes": 4,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-04",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4957,7 +4979,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-04",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -4988,7 +5010,7 @@
       "repeticoes": 3,
       "prioridade": 1,
       "encontradaEm": "2026-11-03",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5013,7 +5035,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5043,7 +5065,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-29",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5068,7 +5090,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5100,7 +5122,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-26",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5136,7 +5158,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5164,7 +5186,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5188,7 +5210,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5215,7 +5237,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5241,7 +5263,65 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174672",
+      "titulo": "Staff Software Engineer",
+      "empresa": "Housecall Pro",
+      "area": "Back-end",
+      "nivel": "Especialista",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "JavaScript",
+        "Python",
+        "Ruby",
+        "SQL",
+        "Docker",
+        "AWS",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "US$ 7.000 a 8.000",
+      "link": "https://remotar.com.br/job/174672",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 0,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-174669",
+      "titulo": "Staff/Lead Backend Engineer (Node.js, multiple teams)",
+      "empresa": "Mimica",
+      "area": "Back-end",
+      "nivel": "Especialista",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "SQL",
+        "MongoDB",
+        "Docker"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174669",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-02",
+      "repeticoes": 1,
+      "prioridade": 0,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5268,7 +5348,7 @@
       "repeticoes": 6,
       "prioridade": 0,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5294,7 +5374,7 @@
       "repeticoes": 2,
       "prioridade": 0,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5329,7 +5409,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5350,7 +5430,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5377,7 +5457,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5404,7 +5484,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5431,38 +5511,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12953218",
-      "titulo": "Desenvolvedor Backend .NET Pleno",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Back-end",
-      "nivel": "Pleno",
-      "regime": "CLT",
-      "modelo": "Híbrido",
-      "local": "São Paulo - São Paulo",
-      "stack": [
-        ".NET",
-        "C#",
-        "SQL",
-        "Docker",
-        "AWS",
-        "Git",
-        "GraphQL",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTMyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-27",
-      "prazo": "2027-01-26",
-      "repeticoes": 2,
-      "prioridade": 0,
-      "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5485,7 +5534,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5515,7 +5564,7 @@
       "repeticoes": 2,
       "prioridade": 0,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5540,7 +5589,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5570,7 +5619,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-25",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5598,7 +5647,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-25",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5623,7 +5672,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5649,7 +5698,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-25",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5680,7 +5729,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5714,7 +5763,7 @@
       "repeticoes": 2,
       "prioridade": 0,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5745,7 +5794,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-17",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5772,7 +5821,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5803,7 +5852,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5831,7 +5880,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5859,7 +5908,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5887,7 +5936,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5915,7 +5964,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5940,7 +5989,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -5971,7 +6020,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6000,7 +6049,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6027,7 +6076,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6056,7 +6105,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-05",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6087,7 +6136,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-03",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6116,38 +6165,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-30",
-      "verificadaEm": "2026-12-02",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12723053",
-      "titulo": "Desenvolvedor(a) Full Stack Pleno (.NET)",
-      "empresa": "Claro",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "CLT",
-      "modelo": "Presencial",
-      "local": "Rio de Janeiro - Rio de Janeiro",
-      "stack": [
-        "Vue",
-        "TypeScript",
-        "JavaScript",
-        "HTML/CSS",
-        ".NET",
-        "C#",
-        "SQL",
-        "MongoDB"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://vempraclaro.gupy.io/job/eyJqb2JJZCI6MTI3MjMwNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-10-23",
-      "prazo": "2026-12-06",
-      "repeticoes": 1,
-      "prioridade": 0,
-      "encontradaEm": "2026-11-11",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6178,7 +6196,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6216,7 +6234,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6249,7 +6267,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6281,7 +6299,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6313,7 +6331,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6346,7 +6364,62 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12979136",
+      "titulo": "Desenvolvedor Full Stack IA Sr",
+      "empresa": "GrupoSC Distribuidora de Medicamentos",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Híbrido",
+      "local": "São Paulo - São Paulo",
+      "stack": [
+        "React",
+        "Java",
+        "Python",
+        "SQL",
+        "Docker",
+        "Git",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://gruposc.gupy.io/job/eyJqb2JJZCI6MTI5NzkxMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-03",
+      "prazo": "2027-03-08",
+      "repeticoes": 1,
+      "prioridade": -1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
+      "status": "aberta"
+    },
+    {
+      "id": "gupy-12974175",
+      "titulo": "Desenvolvedor(a) Backend .NET - Sênior",
+      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Híbrido",
+      "local": "São Paulo - São Paulo",
+      "stack": [
+        ".NET",
+        "C#"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NzQxNzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-12-02",
+      "prazo": "2027-01-31",
+      "repeticoes": 6,
+      "prioridade": -1,
+      "encontradaEm": "2026-12-03",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6376,7 +6449,7 @@
       "repeticoes": 3,
       "prioridade": -1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6402,7 +6475,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6433,7 +6506,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6468,7 +6541,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6503,7 +6576,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6531,7 +6604,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6556,7 +6629,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6593,7 +6666,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6616,7 +6689,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6643,7 +6716,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6674,7 +6747,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6701,7 +6774,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-11",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6729,7 +6802,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6760,7 +6833,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6790,7 +6863,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-28",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6821,7 +6894,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-10-27",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6856,7 +6929,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6879,7 +6952,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6910,7 +6983,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6942,7 +7015,7 @@
       "repeticoes": 1,
       "prioridade": -2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -6971,7 +7044,7 @@
       "repeticoes": 2,
       "prioridade": -2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -7002,7 +7075,7 @@
       "repeticoes": 1,
       "prioridade": -2,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -7028,7 +7101,7 @@
       "repeticoes": 1,
       "prioridade": -2,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -7054,7 +7127,7 @@
       "repeticoes": 2,
       "prioridade": -2,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
     },
     {
@@ -7093,8 +7166,891 @@
       "repeticoes": 1,
       "prioridade": -3,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-02",
+      "verificadaEm": "2026-12-03",
       "status": "aberta"
+    },
+    {
+      "id": "gupy-12955735",
+      "titulo": "Desenvolvedor Full Stack Java/React - Sênior",
+      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "React",
+        "Java",
+        "Docker",
+        "AWS",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTU3MzUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-11-30",
+      "prazo": "2027-01-26",
+      "repeticoes": 6,
+      "prioridade": 3,
+      "encontradaEm": "2026-11-30",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174385",
+      "titulo": "Desenvolvedor Full Stack Java/React - Sênior",
+      "empresa": "Grupo FCamara",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Java",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174385",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-30",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-11-30",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174384",
+      "titulo": "Desenvolvedor Full Stack Java/React",
+      "empresa": "Grupo FCamara",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Java",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174384",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-30",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-11-30",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174087",
+      "titulo": "Desenvolvedor Full Stack Java Sênior | Spring Boot | Angular",
+      "empresa": "Extreme Digital Solutions",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Angular",
+        "Java",
+        "Spring"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174087",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "gupy-12838079",
+      "titulo": "DESENVOLVEDOR JAVA SR",
+      "empresa": "Globalweb",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "Angular",
+        "HTML/CSS",
+        "Java",
+        "SQL",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI4MzgwNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-11-20",
+      "prazo": "2027-01-03",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-11-20",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174445",
+      "titulo": "Pessoa Desenvolvedora Back-End Pleno",
+      "empresa": "ideen",
+      "area": "Back-end",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174445",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-01",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-02",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174086",
+      "titulo": "Pessoa Desenvolvedora Fullstack Pleno",
+      "empresa": "Suflex",
+      "area": "Full-stack",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174086",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174008",
+      "titulo": "Master Backend Developer (Kotlin/Java), Brasil",
+      "empresa": "CI&T",
+      "area": "Back-end",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Java",
+        "Spring",
+        "SQL",
+        "Docker",
+        "AWS",
+        "Git"
+      ],
+      "requisitos": [
+        "Vasta experiência e fluência em linguagens orientadas a objeto, especialmente Java e Kotlin.",
+        "Domínio comprovado de arquitetura de microsserviços.",
+        "Profundo conhecimento e aplicação prática de TDD, DDD, Clean Code e Arquitetura Hexagonal.",
+        "Sólida experiência com bancos de dados SQL.",
+        "Experiência em todo o ciclo de vida de desenvolvimento em ambientes ágeis (Scrum/Kanban).",
+        "Habilidade de solucionar problemas complexos e comunicar soluções de forma clara para times técnicos e não técnicos.",
+        "Domínio de GIT e Git Flow.",
+        "Interesse genuíno e vivência prática no uso de ferramentas de IA generativa e fluxos agênticos aplicados ao desenvolvimento de software (ex: Claude Code, GitHub Copilot ou similares)."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174008",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174004",
+      "titulo": "Arquiteto de Software",
+      "empresa": "HRin Gestão de Pessoas",
+      "area": "Full-stack",
+      "nivel": "Não informado",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Angular",
+        "Vue",
+        "Java",
+        ".NET",
+        "AWS"
+      ],
+      "requisitos": [
+        "Mínimo de 7 anos de experiência comprovada na área de sistemas, com atuação como Analista de Sistemas, Programador de Sistemas ou Desenvolvedor de Sistemas.",
+        "Graduação completa em Ciência da Computação, Engenharia de Software, Engenharia da Computação, Sistemas de Informação ou áreas correlatas.",
+        "Alternativamente, graduação em qualquer área, acrescida de pós-graduação em Arquitetura de Software ou Engenharia de Software, com carga horária mínima de 360 horas.",
+        "Experiência com desenvolvimento de soluções escaláveis em AWS e/ou Azure.",
+        "Conhecimento em Clean Architecture, Hexagonal Architecture, Onion Architecture e Domain-Driven Design (DDD).",
+        "Experiência com desenvolvimento de APIs, sistemas de mensageria, containers e práticas de CI/CD.",
+        "Sólida atuação com Java ou .NET.",
+        "Experiência com React, Angular ou Vue."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174004",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-173991",
+      "titulo": "Work From Home Full-Stack Engineer (Vue.js, Python)",
+      "empresa": "BairesDev",
+      "area": "Full-stack",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Vue",
+        "JavaScript",
+        "Python"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/173991",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-173955",
+      "titulo": "Work From Home Data Analyst (Spark & Python)",
+      "empresa": "BairesDev",
+      "area": "Back-end",
+      "nivel": "Não informado",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Python",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/173955",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 4,
+      "prioridade": 2,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174285",
+      "titulo": "Desenvolvedor(a) .NET Sênior",
+      "empresa": "NAVA",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        ".NET"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174285",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-30",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-30",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174186",
+      "titulo": "Engineering Manager - Frontend - Consumer",
+      "empresa": "Kraken Digital Asset Exchange",
+      "area": "Front-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174186",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-28",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-28",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174128",
+      "titulo": "Desenvolvedor Java/Python Sênior",
+      "empresa": "NAVA",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Python",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174128",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-28",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174092",
+      "titulo": "Desenvolvedor Backend .NET Sênior",
+      "empresa": "Deal Group",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        ".NET"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174092",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174076",
+      "titulo": "Pessoa Desenvolvedora Front End",
+      "empresa": "ideen",
+      "area": "Front-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Angular",
+        "Tailwind",
+        "APIs REST",
+        "GraphQL",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174076",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174065",
+      "titulo": "Semi-Senior Full-stack Engineer - Technology",
+      "empresa": "Truelogic Software",
+      "area": "Full-stack",
+      "nivel": "Pleno/Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "JavaScript",
+        "HTML/CSS",
+        ".NET",
+        "C#",
+        "AWS",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174065",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174064",
+      "titulo": "Head of Engineering (TypeScript / React / GCP / AI), Supply Chain Operations",
+      "empresa": "Sierra Studio",
+      "area": "Front-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "TypeScript",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174064",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174063",
+      "titulo": "Senior .NET Developer",
+      "empresa": "Somnio Software",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Freela",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        ".NET",
+        "C#",
+        "SQL",
+        "Docker",
+        "AWS",
+        "Git",
+        "APIs REST"
+      ],
+      "requisitos": [
+        "Solid experience as a .NET developer (C#, .NET / .NET Core), at a senior level.",
+        "Experience building and consuming RESTful APIs.",
+        "Experience with relational databases (SQL Server or similar) and an ORM such as Entity Framework.",
+        "Good knowledge of software design principles, testing and version control with Git.",
+        "Ability to work autonomously in a remote, distributed team.",
+        "Intermediate English (spoken and written), to communicate with the client.",
+        "Experience with cloud platforms (Azure or AWS) and CI/CD pipelines.",
+        "Experience with microservices, messaging or containers (Docker)."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174063",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174062",
+      "titulo": "Senior Developer (Python/React/AI), Brazil",
+      "empresa": "CI&T",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Java",
+        "Python",
+        ".NET",
+        "Ruby",
+        "Git",
+        "Testes"
+      ],
+      "requisitos": [
+        "Seniority & AI Track Record: Senior-level AI Engineer with a solid track record delivering AI-powered applications to production.",
+        "Backend (Python): Strong backend experience in Python, including APIs, services, and data processing pipelines.",
+        "Frontend (React): Strong frontend experience in React, building responsive, component-driven, and production-ready interfaces.",
+        "LLM Applications: Hands-on experience building LLM-powered applications, covering prompt and context engineering, RAG, tool orchestration, and multi-agent designs.",
+        "Vector Databases & Data Pipelines: Experience with vector databases and context data pipelines for feeding agentic and AI systems with reliable, high-quality inputs.",
+        "AI Evals & Red Teaming: Experience evaluating probabilistic behavior with evals and tests, and awareness of AI red teaming practices (hallucinations, prompt injections, data leaks).",
+        "Agentic Development: Experience using AI coding agents and building custom agents, skills, or commands to accelerate delivery and promote team-level reuse.",
+        "Software Engineering Fundamentals: Solid command of microservices, event-driven systems, CI/CD pipelines, TDD, and observability practices."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174062",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174060",
+      "titulo": "Senior Backend Engineer - LATAM",
+      "empresa": "TrashLab",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "SQL",
+        "Docker",
+        "AWS"
+      ],
+      "requisitos": [
+        "Experience with AWS, Docker, and CI/CD.",
+        "Experience building AI-powered products.",
+        "Strong product mindset and ability to turn ambiguous problems into practical solutions.",
+        "Fully remote within LATAM.",
+        "Full-time engagement.",
+        "Must overlap with Pacific Time."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174060",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174059",
+      "titulo": "Senior Backend Modernization Engineer (.NET)",
+      "empresa": "Nortal",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Angular",
+        "Vue",
+        "JavaScript",
+        "Express",
+        "Python",
+        ".NET",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174059",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174031",
+      "titulo": "Engenheiro de Software Nível II",
+      "empresa": "Geekhunter",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "Ruby",
+        "SQL",
+        "AWS",
+        "Testes"
+      ],
+      "requisitos": [
+        "5+ anos de experiência na carreira",
+        "Inglês avançado",
+        "Node.js",
+        "Redis",
+        "Python",
+        "JavaScript",
+        "PostgreSQL",
+        "RabbitMQ"
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174031",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174030",
+      "titulo": "Desenvolvedor(a) Back-end Java/Python Sênior",
+      "empresa": "Geekhunter",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Java",
+        "Spring",
+        "Python",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [
+        "5+ anos de experiência na carreira",
+        "Integração com APIs REST e SOAP",
+        "Java",
+        "Python",
+        "Spring Boot e Node.js",
+        "Conhecimento/Experiência no segmento financeiro",
+        "Desenvolver, manter e evoluir aplicações back-end utilizando Java, Python e seus respectivos frameworks.",
+        "Desenvolver, documentar, consumir e integrar APIs REST."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174030",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174025",
+      "titulo": "Remote Contractor - Senior Full-Stack TypeScript Developer",
+      "empresa": "Stack Builders",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "TypeScript",
+        "HTML/CSS",
+        "Tailwind",
+        "Python",
+        "SQL",
+        "AWS"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174025",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174012",
+      "titulo": "Sênior Java Developer, Brasil",
+      "empresa": "CI&T",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Java",
+        "Spring",
+        "AWS"
+      ],
+      "requisitos": [
+        "AWS (EKS, ECR).",
+        "Padrões de arquitetura do setor financeiro (ex.: BIAN).",
+        "Compliance e trilhas de auditoria no setor financeiro.",
+        "Integração com bancos de dados relacionais e NoSQL.",
+        "Certificações AWS: AWS Certified Developer – Associate e/ou AWS Certified Solutions Architect – Associate.\"",
+        "#MidLevel",
+        "- Plano de saúde e odontológico;",
+        "- Vale alimentação e refeição;"
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174012",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "remotar-174003",
+      "titulo": "Pessoa Desenvolvedora Full Stack - Sênior",
+      "empresa": "Mollica IT",
+      "area": "Full-stack",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Angular",
+        "Vue",
+        "Java",
+        ".NET",
+        "AWS"
+      ],
+      "requisitos": [
+        "Experiência com Java ou .NET;",
+        "Conhecimento em frameworks Front-end: React, Angular ou Vue;",
+        "Experiência com bancos de dados relacionais e NoSQL;",
+        "Vivência profissional como Arquiteto(a) de Software , Desenvolvedor(a) ou Analista de Sistemas ;",
+        "Conhecimento em arquiteturas Clean, Hexagonal, Onion e DDD ;",
+        "Domínio em APIs, mensageria, containers e práticas de CI/CD;",
+        "Graduação na área de Tecnologia ou formação equivalente , com pós-graduação em Arquitetura ou Engenharia de Software.",
+        "Certificações técnicas na área de atuação."
+      ],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174003",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-11-27",
+      "repeticoes": 1,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-27",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "gupy-12901708",
+      "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
+      "empresa": "Quality Digital",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "CLT",
+      "modelo": "Remoto",
+      "local": "Brasil",
+      "stack": [
+        "JavaScript",
+        "HTML/CSS",
+        ".NET",
+        "C#",
+        "SQL",
+        "Git",
+        "APIs REST",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-11-19",
+      "prazo": "2027-01-16",
+      "repeticoes": 2,
+      "prioridade": 1,
+      "encontradaEm": "2026-11-19",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
+    },
+    {
+      "id": "gupy-12723053",
+      "titulo": "Desenvolvedor(a) Full Stack Pleno (.NET)",
+      "empresa": "Claro",
+      "area": "Full-stack",
+      "nivel": "Pleno",
+      "regime": "CLT",
+      "modelo": "Presencial",
+      "local": "Rio de Janeiro - Rio de Janeiro",
+      "stack": [
+        "Vue",
+        "TypeScript",
+        "JavaScript",
+        "HTML/CSS",
+        ".NET",
+        "C#",
+        "SQL",
+        "MongoDB"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://vempraclaro.gupy.io/job/eyJqb2JJZCI6MTI3MjMwNTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+      "fonte": "Gupy",
+      "publicadaEm": "2026-10-23",
+      "prazo": "2026-12-06",
+      "repeticoes": 1,
+      "prioridade": 0,
+      "encontradaEm": "2026-11-11",
+      "verificadaEm": "2026-12-02",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-03"
     },
     {
       "id": "remotar-173957",
@@ -16298,38 +17254,6 @@
       "encerradaEm": "2026-11-22"
     },
     {
-      "id": "gupy-12803323",
-      "titulo": "Desenvolvedor Backend Pleno",
-      "empresa": "GIRO.TECH - Tecnologia para originação e distribuição de crédito.",
-      "area": "Back-end",
-      "nivel": "Pleno",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "Java",
-        "Spring",
-        "Python",
-        "Docker",
-        "AWS",
-        "Git",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTI4MDMzMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-06",
-      "prazo": "2026-11-20",
-      "repeticoes": 1,
-      "prioridade": 4,
-      "encontradaEm": "2026-11-07",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
       "id": "remotar-172460",
       "titulo": "Frontend Developer Sênior",
       "empresa": "cVortex",
@@ -16380,34 +17304,6 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "gupy-12803588",
-      "titulo": "Desenvolvedor Backend Sênior",
-      "empresa": "GIRO.TECH - Tecnologia para originação e distribuição de crédito.",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "Java",
-        "Spring",
-        "Python",
-        "AWS"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://girotech.gupy.io/job/eyJqb2JJZCI6MTI4MDM1ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-06",
-      "prazo": "2026-11-20",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-07",
       "verificadaEm": "2026-11-20",
       "status": "encerrada",
       "encerradaEm": "2026-11-21"
@@ -21240,863 +22136,6 @@
       "verificadaEm": "2026-11-18",
       "status": "encerrada",
       "encerradaEm": "2026-11-19"
-    },
-    {
-      "id": "gupy-12850422",
-      "titulo": "DESENVOLVEDOR FRONT-END REACT",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Front-end",
-      "nivel": "Júnior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "React",
-        "Vue",
-        "TypeScript",
-        "JavaScript",
-        "HTML/CSS",
-        "Node.js",
-        "Express",
-        "Git"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI4NTA0MjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-06",
-      "prazo": "2027-01-05",
-      "repeticoes": 2,
-      "prioridade": 7,
-      "encontradaEm": "2026-11-07",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170956",
-      "titulo": "Pessoa Desenvolvedora Júnior Golang",
-      "empresa": "Quality Digital",
-      "area": "Back-end",
-      "nivel": "Júnior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Go",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170956",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 5,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-171038",
-      "titulo": "Pessoa Desenvolvedora Back-end Java Sênior",
-      "empresa": "Zallpy Digital",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT ou PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Java",
-        "Spring",
-        "SQL",
-        "MongoDB",
-        "Git",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/171038",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-171032",
-      "titulo": "Pessoa Desenvolvedora de Automações e Agentes Bilíngue Sênior",
-      "empresa": "RPO Solutions",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Python",
-        ".NET",
-        "C#",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/171032",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170896",
-      "titulo": "Desenvolvedor (a) Fullstack Sênior",
-      "empresa": "Aevium",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML/CSS",
-        ".NET",
-        "C#",
-        "SQL",
-        "Docker"
-      ],
-      "requisitos": [
-        "Experiência sólida como desenvolvedor(a) Fullstack Sênior",
-        "Back-end: C#, .NET / .NET Core, ASP.NET Web API",
-        "Criação e manutenção de APIs REST",
-        "Entity Framework Core e SQL Server",
-        "Boas práticas: SOLID, Clean Architecture, Design Patterns",
-        "Autenticação/autorização (JWT, OAuth)",
-        "Front-end: React.js com TypeScript",
-        "Hooks, gerenciamento de estado (Context, Redux ou similar)"
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170896",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12774448",
-      "titulo": "Desenvolvedor Fullstack DotNet +Angular Sênior (4819)",
-      "empresa": "Keep Simple",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "Angular",
-        ".NET",
-        "C#",
-        "SQL",
-        "Docker",
-        "AWS",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTI3NzQ0NDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-10-26",
-      "prazo": "2026-12-22",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-10-26",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-171048",
-      "titulo": "Desenvolvedor FullStack PL (Springboot + Angular)",
-      "empresa": "Union IT",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Angular",
-        "Java",
-        "Spring",
-        "Git",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/171048",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170985",
-      "titulo": "Manager II, Platform Engineering (Compute) - Brazil",
-      "empresa": "Housecall Pro",
-      "area": "Back-end",
-      "nivel": "Não informado",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Python",
-        "Go",
-        "Ruby",
-        "AWS",
-        "Git"
-      ],
-      "requisitos": [],
-      "salario": "US$ 8.500",
-      "link": "https://remotar.com.br/job/170985",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170982",
-      "titulo": "Software Dev Engr II",
-      "empresa": "CSG",
-      "area": "Back-end",
-      "nivel": "Não informado",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "JavaScript",
-        "Node.js",
-        "Java",
-        "Python",
-        ".NET",
-        "C#",
-        "SQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170982",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170905",
-      "titulo": "Desenvolvedor(a) Full-Stack Pleno (Java/React)",
-      "empresa": "Zummit",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Angular",
-        "JavaScript",
-        "HTML/CSS",
-        "Java",
-        "Spring",
-        "Ruby",
-        "SQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170905",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gh-board-8923667002",
-      "titulo": "Engenharia de Software Fullsatck Pleno - Python e React | RD Station (Remoto)",
-      "empresa": "RD Station",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto, Brasil",
-      "stack": [
-        "React",
-        "Python",
-        "SQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://job-boards.greenhouse.io/rdstation/jobs/8923667002",
-      "fonte": "Greenhouse",
-      "publicadaEm": "2026-10-29",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-10-29",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12782348",
-      "titulo": "Desenvolvedor Python PL/GCP",
-      "empresa": "Stefanini Group",
-      "area": "Back-end",
-      "nivel": "Pleno",
-      "regime": "CLT",
-      "modelo": "Presencial",
-      "local": "Curitiba - Paraná",
-      "stack": [
-        "Python",
-        "SQL",
-        "Docker",
-        "Git",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI3ODIzNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-10-26",
-      "prazo": "2026-11-30",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-10-26",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-171369",
-      "titulo": "Desenvolvedor Fullstack Sênior (Java, Kotlin e Vue.js) | Remoto",
-      "empresa": "Premiersoft",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Vue",
-        "JavaScript",
-        "Java"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/171369",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-13",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-171035",
-      "titulo": "Desenvolvedor(a) Java/Angular Sênior",
-      "empresa": "Deloitte-RPO",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Angular",
-        "Java",
-        "Spring",
-        "SQL",
-        "AWS",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/171035",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170996",
-      "titulo": "Contractor: Full Stack Engineer, Marketing",
-      "empresa": "Newsela",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "JavaScript",
-        "HTML/CSS"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170996",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170988",
-      "titulo": "Senior Software Engineer",
-      "empresa": "Housecall Pro",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Ruby"
-      ],
-      "requisitos": [],
-      "salario": "US$ 5.880 a 7.350",
-      "link": "https://remotar.com.br/job/170988",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-12",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170981",
-      "titulo": "Senior Software Engineer",
-      "empresa": "Coinbase",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "Go",
-        "Ruby"
-      ],
-      "requisitos": [],
-      "salario": "R$ 36.955 a 38.900",
-      "link": "https://remotar.com.br/job/170981",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170980",
-      "titulo": "Senior Full-Stack Developer con experiencia en Node.js y React.js – Remoto (LATAM)",
-      "empresa": "Coderio",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "HTML/CSS",
-        "Tailwind",
-        "Node.js",
-        "NestJS",
-        "Express"
-      ],
-      "requisitos": [
-        "Experiencia: +5 años de experiencia comprobable en desarrollo de software Fullstack.",
-        "Sólido dominio técnico: Dominio experto de Node.js, React.js y TypeScript .",
-        "Bases de Datos & Cloud: Experiencia en modelado y consultas con PostgreSQL / SQL , así como conocimientos prácticos en AWS , integración de pipelines CI/CD y gestión de contenedores con Docker .",
-        "Nivel de Inglés: Intermedio / B2 (Capacidad para mantener conversaciones fluidas, articular soluciones técnicas y participar en reuniones internacionales).",
-        "Metodologías: Experiencia comprobada trabajando en entornos ágiles ( Scrum / Kanban ).",
-        "Soft Skills: Capacidad de abstracción, proactividad, buenas habilidades interpersonales para interactuar con áreas de negocio y autonomía para trabajar de forma remota.",
-        "Experiencia en orquestación avanzada con Kubernetes e Infraestructura como Código con Terraform / CloudFormation .",
-        "Conocimientos en arquitecturas orientadas a eventos (SQS / SNS / Kafka) o arquitecturas Serverless (AWS Lambda, API Gateway)."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170980",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170976",
-      "titulo": "Senior Full-Stack Engineer - Internal Tools",
-      "empresa": "Alpaca",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "HTML/CSS",
-        "Tailwind",
-        "Go",
-        "SQL",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "US$ 500",
-      "link": "https://remotar.com.br/job/170976",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170975",
-      "titulo": "Senior Full-Stack Engineer - Alpaca Connect",
-      "empresa": "Alpaca",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "Go",
-        "SQL",
-        "Docker",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "US$ 500",
-      "link": "https://remotar.com.br/job/170975",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170972",
-      "titulo": "Senior Data Platform Engineer",
-      "empresa": "Alpaca",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Python",
-        "SQL"
-      ],
-      "requisitos": [
-        "Experience with distributed query engines such as Trino, Presto, or Spark, and open table formats such as Apache Iceberg.",
-        "Experience with streaming and real-time data infrastructure such as Kafka, Redpanda, Flink, or Debezium.",
-        "Experience with AI and agent infrastructure, including MCP servers, retrieval systems, agent observability, or LLM evaluation.",
-        "Experience supporting ML infrastructure using technologies such as MLflow, Vertex AI, or similar platforms.",
-        "Experience with real-time analytics engines such as ClickHouse, Pinot, or Druid.",
-        "Experience designing and operating infrastructure across multiple cloud regions, including workload isolation and cost-performance trade-offs.",
-        "Competitive Salary & Stock Options",
-        "Health Benefits"
-      ],
-      "salario": "US$ 500",
-      "link": "https://remotar.com.br/job/170972",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170951",
-      "titulo": "Profissional Fullstack (.NET+Vue) Sênior",
-      "empresa": "Luby",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Vue",
-        "JavaScript",
-        ".NET",
-        "SQL",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170951",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "remotar-170938",
-      "titulo": "Desenvolvedor Apex SR",
-      "empresa": "CTC",
-      "area": "Front-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "SQL",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/170938",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-11",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12837894",
-      "titulo": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
-      "empresa": "Quality Digital",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "React",
-        ".NET",
-        "C#",
-        "SQL",
-        "Git",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI4Mzc4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-09",
-      "prazo": "2027-01-03",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12870864",
-      "titulo": "Desenvolvedor FullStack - Pleno",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "CLT",
-      "modelo": "Híbrido",
-      "local": "São Paulo - São Paulo",
-      "stack": [
-        "Angular",
-        "Java",
-        "Spring",
-        "SQL",
-        "Git",
-        "APIs REST",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI4NzA4NjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-11",
-      "prazo": "2027-01-10",
-      "repeticoes": 1,
-      "prioridade": 0,
-      "encontradaEm": "2026-11-11",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12861941",
-      "titulo": "Desenvolvedor FullStack Pleno",
-      "empresa": "Scania Latin America",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "CLT",
-      "modelo": "Híbrido",
-      "local": "São Bernardo do Campo - São Paulo",
-      "stack": [
-        "Angular",
-        "Vue",
-        "TypeScript",
-        "JavaScript",
-        "HTML/CSS",
-        "Python",
-        ".NET",
-        "C#"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://scania.gupy.io/job/eyJqb2JJZCI6MTI4NjE5NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-10",
-      "prazo": "2026-11-17",
-      "repeticoes": 1,
-      "prioridade": 0,
-      "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12844270",
-      "titulo": "Pessoa Desenvolvedora Back-end (Java)",
-      "empresa": "ioasys",
-      "area": "Back-end",
-      "nivel": "Não informado",
-      "regime": "CLT",
-      "modelo": "Híbrido",
-      "local": "Belo Horizonte - Minas Gerais",
-      "stack": [
-        "Java",
-        "Spring",
-        "SQL",
-        "AWS"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://ioasys.gupy.io/job/eyJqb2JJZCI6MTI4NDQyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-05",
-      "prazo": "2026-12-31",
-      "repeticoes": 2,
-      "prioridade": 0,
-      "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12776710",
-      "titulo": "Desenvolvedor Full Stack java - Sênior",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Híbrido",
-      "local": "São Paulo - São Paulo",
-      "stack": [
-        "React",
-        "Java",
-        "Spring",
-        "SQL",
-        "Git",
-        "APIs REST"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI3NzY3MTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-10-26",
-      "prazo": "2026-12-22",
-      "repeticoes": 2,
-      "prioridade": -1,
-      "encontradaEm": "2026-10-26",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
-    },
-    {
-      "id": "gupy-12700651",
-      "titulo": "Desenvolvedor(a) .NET Sênior",
-      "empresa": "Vetta Tecnologia",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Híbrido",
-      "local": "São Paulo - São Paulo",
-      "stack": [
-        "Angular",
-        "JavaScript",
-        ".NET",
-        "C#",
-        "SQL",
-        "Docker",
-        "Git"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://vetta.gupy.io/job/eyJqb2JJZCI6MTI3MDA2NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-10-09",
-      "prazo": "2027-04-06",
-      "repeticoes": 1,
-      "prioridade": -1,
-      "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-11-17",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-18"
     }
   ]
 }
