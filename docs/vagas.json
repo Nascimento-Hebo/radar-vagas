@@ -1,14 +1,14 @@
 {
-  "atualizadoEm": "2026-12-05T18:46:34.970Z",
-  "dataRodada": "2026-12-05",
+  "atualizadoEm": "2026-12-06T18:43:40.978Z",
+  "dataRodada": "2026-12-06",
   "totais": {
-    "abertas": 245,
-    "novas": 14,
-    "encerradas": 13,
+    "abertas": 242,
+    "novas": 3,
+    "encerradas": 2,
     "porArea": {
       "Front-end": 9,
-      "Full-stack": 91,
-      "Back-end": 145
+      "Full-stack": 87,
+      "Back-end": 146
     }
   },
   "vagas": [
@@ -34,7 +34,7 @@
       "repeticoes": 1,
       "prioridade": 7,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -73,7 +73,7 @@
       "repeticoes": 1,
       "prioridade": 7,
       "encontradaEm": "2026-11-08",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -100,7 +100,7 @@
       "repeticoes": 1,
       "prioridade": 6,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -125,7 +125,7 @@
       "repeticoes": 1,
       "prioridade": 6,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -150,7 +150,7 @@
       "repeticoes": 1,
       "prioridade": 6,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -180,7 +180,7 @@
       "repeticoes": 3,
       "prioridade": 5,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -203,7 +203,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -230,7 +230,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -257,7 +257,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -295,31 +295,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174450",
-      "titulo": "Desenvolvedor PHP/Laravel I",
-      "empresa": "NAVA",
-      "area": "Back-end",
-      "nivel": "Júnior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "PHP",
-        "Laravel"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174450",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-12-01",
-      "repeticoes": 1,
-      "prioridade": 5,
-      "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -350,7 +326,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -374,7 +350,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -405,7 +381,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -436,7 +412,7 @@
       "repeticoes": 1,
       "prioridade": 5,
       "encontradaEm": "2026-11-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -461,7 +437,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -491,7 +467,7 @@
       "repeticoes": 2,
       "prioridade": 4,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -530,7 +506,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -554,7 +530,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -582,7 +558,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -614,7 +590,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -651,7 +627,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -686,7 +662,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -713,7 +689,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -744,7 +720,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -765,7 +741,7 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -796,7 +772,31 @@
       "repeticoes": 1,
       "prioridade": 4,
       "encontradaEm": "2026-11-07",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-175284",
+      "titulo": "Senior Engineer – Projeto PJ de 3 a 5 semanas (USD 8–15 mil)",
+      "empresa": "HyperStay",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "PJ",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "Go",
+        "SQL"
+      ],
+      "requisitos": [],
+      "salario": "US$ 8.000 a 15.000",
+      "link": "https://remotar.com.br/job/175284",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-06",
+      "repeticoes": 1,
+      "prioridade": 3,
+      "encontradaEm": "2026-12-06",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -828,7 +828,7 @@
       "repeticoes": 2,
       "prioridade": 3,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -852,7 +852,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -879,7 +879,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -905,7 +905,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -928,7 +928,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -953,7 +953,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -978,7 +978,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1002,7 +1002,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1027,7 +1027,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1057,7 +1057,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1086,7 +1086,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1118,7 +1118,7 @@
       "repeticoes": 2,
       "prioridade": 3,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1146,7 +1146,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1175,7 +1175,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1200,7 +1200,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1231,7 +1231,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1258,7 +1258,7 @@
       "repeticoes": 1,
       "prioridade": 3,
       "encontradaEm": "2026-11-07",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1289,7 +1289,33 @@
       "repeticoes": 2,
       "prioridade": 3,
       "encontradaEm": "2026-11-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
+      "status": "aberta"
+    },
+    {
+      "id": "remotar-175288",
+      "titulo": "Mid Level .NET Developer, Brazil",
+      "empresa": "CI&T",
+      "area": "Back-end",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        ".NET",
+        "C#",
+        "SQL",
+        "APIs REST"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/175288",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-06",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-06",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1320,7 +1346,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1344,7 +1370,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1365,7 +1391,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1401,7 +1427,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1426,7 +1452,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1453,7 +1479,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1492,7 +1518,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1520,7 +1546,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1555,7 +1581,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1585,7 +1611,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1624,7 +1650,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1652,10 +1678,10 @@
       "fonte": "Gupy",
       "publicadaEm": "2026-12-03",
       "prazo": "2027-01-02",
-      "repeticoes": 2,
+      "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1679,7 +1705,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1718,7 +1744,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1741,7 +1767,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1765,7 +1791,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1792,7 +1818,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1816,7 +1842,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1842,7 +1868,7 @@
       "repeticoes": 3,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1865,7 +1891,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1889,7 +1915,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1920,7 +1946,7 @@
       "repeticoes": 4,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1951,7 +1977,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -1981,7 +2007,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2007,7 +2033,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2036,7 +2062,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2060,7 +2086,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2084,7 +2110,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2112,7 +2138,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2137,7 +2163,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2161,7 +2187,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2188,7 +2214,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2215,7 +2241,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2254,7 +2280,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2277,37 +2303,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
-      "status": "aberta"
-    },
-    {
-      "id": "remotar-174443",
-      "titulo": "Desenvolvedor Fullstack Pleno",
-      "empresa": "Mblabs",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "Java",
-        "Spring",
-        "SQL",
-        "MongoDB",
-        "AWS",
-        "Git",
-        "Testes"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/174443",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-12-01",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2344,7 +2340,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2374,7 +2370,7 @@
       "repeticoes": 4,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2404,7 +2400,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2430,7 +2426,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2461,7 +2457,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2489,7 +2485,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2514,7 +2510,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2542,7 +2538,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2566,7 +2562,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2593,7 +2589,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2621,7 +2617,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2652,7 +2648,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2683,7 +2679,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2707,7 +2703,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2736,7 +2732,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2767,7 +2763,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2795,7 +2791,7 @@
       "repeticoes": 2,
       "prioridade": 2,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2825,7 +2821,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2852,7 +2848,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2883,7 +2879,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2913,7 +2909,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2944,7 +2940,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -2975,7 +2971,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-10-28",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3006,7 +3002,7 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3030,76 +3026,34 @@
       "repeticoes": 1,
       "prioridade": 2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
-      "id": "gh-react-brasil-vagas-3036",
-      "titulo": "Dev Fullstack React/React Native + Java Pleno na Protege Cash",
-      "empresa": "Protege Cash",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "CLT ou PJ",
-      "modelo": "Presencial",
-      "local": "São Paulo",
+      "id": "remotar-175286",
+      "titulo": "AI Loop Engineer",
+      "empresa": "SearchApi",
+      "area": "Back-end",
+      "nivel": "Sênior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
       "stack": [
-        "React",
         "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "NestJS",
-        "Java",
+        "Python",
+        "Ruby",
         "SQL",
-        "MongoDB"
-      ],
-      "requisitos": [
-        "React com TypeScript: hooks, gerenciamento de estado, formulários e roteamento (buscamos entendimento dos conceitos, não de uma biblioteca específica)",
-        "React Native: navegação, módulos nativos e gerenciamento de estado",
-        "Segurança mobile: biometria, autenticação forte e proteção contra engenharia reversa (ex.: anti-tamper/RASP)",
-        "Backend em Java com Quarkus, em arquitetura de microsserviços",
-        "Bancos relacionais e não relacionais (SQL Server e MongoDB)",
-        "Sistemas distribuídos: comunicação entre serviços, filas, cache e resiliência (retry, circuit breaker)",
-        "AWS (armazenamento de objetos, filas, processamento assíncrono) e Docker",
-        "Testes automatizados, code review, SonarQube, Git e CI/CD"
-      ],
-      "salario": "",
-      "link": "https://github.com/react-brasil/vagas/issues/3036",
-      "fonte": "GitHub · react-brasil/vagas",
-      "publicadaEm": "2026-10-21",
-      "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
-      "status": "aberta"
-    },
-    {
-      "id": "gh-phpdevbr-vagas-1332",
-      "titulo": "Desenvolvedor(a) Full Stack Pleno (PHP/Laravel backend e Vue.js) - 100% Presencial no Jardim Europa, São Paulo.",
-      "empresa": "Jardim Europa, São Paulo.",
-      "area": "Full-stack",
-      "nivel": "Pleno",
-      "regime": "PJ",
-      "modelo": "Presencial",
-      "local": "Brasil",
-      "stack": [
-        "Vue",
-        "JavaScript",
-        "PHP",
-        "Laravel",
-        "SQL",
-        "Docker",
-        "Git",
         "APIs REST"
       ],
       "requisitos": [],
-      "salario": "R$ 6.500",
-      "link": "https://github.com/phpdevbr/vagas/issues/1332",
-      "fonte": "GitHub · phpdevbr/vagas",
-      "publicadaEm": "2026-10-21",
+      "salario": "",
+      "link": "https://remotar.com.br/job/175286",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-06",
       "repeticoes": 1,
-      "prioridade": 2,
-      "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
+      "prioridade": 1,
+      "encontradaEm": "2026-12-06",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3134,7 +3088,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3159,7 +3113,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3189,7 +3143,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3214,7 +3168,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3250,7 +3204,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3271,7 +3225,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3299,7 +3253,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3327,7 +3281,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3364,7 +3318,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3388,10 +3342,10 @@
       "link": "https://remotar.com.br/job/175092",
       "fonte": "Remotar",
       "publicadaEm": "2026-12-04",
-      "repeticoes": 2,
+      "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3412,7 +3366,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3440,7 +3394,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3469,7 +3423,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3498,7 +3452,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3530,7 +3484,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3554,7 +3508,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3578,7 +3532,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3601,7 +3555,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3628,7 +3582,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3653,7 +3607,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3680,7 +3634,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3718,7 +3672,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3746,7 +3700,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3772,7 +3726,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3799,7 +3753,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3823,7 +3777,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3849,7 +3803,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3875,7 +3829,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3905,7 +3859,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3929,7 +3883,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3956,7 +3910,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -3987,7 +3941,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4024,7 +3978,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4054,7 +4008,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4078,7 +4032,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4104,7 +4058,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4143,7 +4097,7 @@
       "repeticoes": 3,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4169,7 +4123,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4193,7 +4147,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4226,7 +4180,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4263,7 +4217,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4289,7 +4243,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4318,7 +4272,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4345,7 +4299,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4382,7 +4336,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-29",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4413,7 +4367,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4443,7 +4397,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4471,7 +4425,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4500,7 +4454,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4531,7 +4485,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4565,7 +4519,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4591,7 +4545,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4615,7 +4569,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4640,7 +4594,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-17",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4671,7 +4625,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4700,7 +4654,7 @@
       "repeticoes": 2,
       "prioridade": 1,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4723,7 +4677,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-14",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4749,7 +4703,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4778,7 +4732,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-11",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4809,7 +4763,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-07",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4836,7 +4790,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4872,7 +4826,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4895,7 +4849,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4925,7 +4879,7 @@
       "repeticoes": 4,
       "prioridade": 1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4956,7 +4910,7 @@
       "repeticoes": 3,
       "prioridade": 1,
       "encontradaEm": "2026-11-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -4986,7 +4940,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-29",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5011,7 +4965,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5043,7 +4997,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-26",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5079,7 +5033,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5107,7 +5061,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-10-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5131,7 +5085,7 @@
       "repeticoes": 1,
       "prioridade": 1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5161,7 +5115,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5192,7 +5146,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5223,7 +5177,7 @@
       "repeticoes": 4,
       "prioridade": 0,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5244,7 +5198,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5273,7 +5227,7 @@
       "repeticoes": 2,
       "prioridade": 0,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5303,7 +5257,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5331,7 +5285,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5358,7 +5312,7 @@
       "repeticoes": 6,
       "prioridade": 0,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5384,7 +5338,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5419,7 +5373,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5446,7 +5400,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5475,7 +5429,7 @@
       "repeticoes": 2,
       "prioridade": 0,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5505,7 +5459,7 @@
       "repeticoes": 2,
       "prioridade": 0,
       "encontradaEm": "2026-11-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5530,7 +5484,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5560,7 +5514,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-25",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5588,7 +5542,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-25",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5613,7 +5567,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5639,7 +5593,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-25",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5670,7 +5624,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5701,7 +5655,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-17",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5728,7 +5682,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5759,7 +5713,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5787,7 +5741,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5815,7 +5769,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5843,7 +5797,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5871,7 +5825,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-13",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5896,7 +5850,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-10",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5921,7 +5875,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5952,7 +5906,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -5981,7 +5935,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6008,7 +5962,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6037,7 +5991,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6068,7 +6022,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-11-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6097,7 +6051,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6128,7 +6082,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6166,7 +6120,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6199,7 +6153,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6231,7 +6185,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6263,40 +6217,7 @@
       "repeticoes": 1,
       "prioridade": 0,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
-      "status": "aberta"
-    },
-    {
-      "id": "gh-board-4743468005",
-      "titulo": "SOFTWARE DEVELOPER ANALYST III (Java) | Fraud - Vaga Afirmativa Pessoa com Deficiência",
-      "empresa": "Inter",
-      "area": "Back-end",
-      "nivel": "Não informado",
-      "regime": "Não informado",
-      "modelo": "Não informado",
-      "local": "Belo Horizonte, MG",
-      "stack": [
-        "React",
-        "Java"
-      ],
-      "requisitos": [
-        "5+ anos de experiência em desenvolvimento backend.",
-        "Java em ambiente de produção (microsserviços).",
-        "Experiência com sistemas críticos (performance e disponibilidade).",
-        "Capacidade de trabalhar em time e com stakeholders de negócio.",
-        "Disponibilidade para atuação presencial em BH.",
-        "Ensino superior completo",
-        "Experiência com uso de IA no fluxo de desenvolvimento (Cursor ou similar).",
-        "Conhecimento em frontend (React)"
-      ],
-      "salario": "",
-      "link": "https://boards.greenhouse.io/inter/jobs/4743468005?gh_jid=4743468005",
-      "fonte": "Greenhouse",
-      "publicadaEm": "2026-10-21",
-      "repeticoes": 1,
-      "prioridade": 0,
-      "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6327,7 +6248,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-12-05",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6358,7 +6279,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6381,7 +6302,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-12-04",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6411,7 +6332,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6436,7 +6357,7 @@
       "repeticoes": 6,
       "prioridade": -1,
       "encontradaEm": "2026-12-03",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6466,7 +6387,7 @@
       "repeticoes": 3,
       "prioridade": -1,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6492,7 +6413,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6523,7 +6444,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6551,7 +6472,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-11-26",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6576,7 +6497,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-24",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6613,7 +6534,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6636,7 +6557,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6663,7 +6584,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6694,7 +6615,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-16",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6721,7 +6642,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-11",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6749,7 +6670,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-09",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6780,7 +6701,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-11-06",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6810,7 +6731,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-28",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6841,7 +6762,7 @@
       "repeticoes": 2,
       "prioridade": -1,
       "encontradaEm": "2026-10-27",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6876,7 +6797,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6899,38 +6820,7 @@
       "repeticoes": 1,
       "prioridade": -1,
       "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
-      "status": "aberta"
-    },
-    {
-      "id": "gupy-12690879",
-      "titulo": "Desenvolvedor(a) Full Stack Sênior",
-      "empresa": "GRUPO FUTURO",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Híbrido",
-      "local": "Porto Alegre - Rio Grande do Sul",
-      "stack": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "JavaScript",
-        "Node.js",
-        "NestJS",
-        ".NET",
-        "C#"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://grupofuturo.gupy.io/job/eyJqb2JJZCI6MTI2OTA4NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-10-21",
-      "prazo": "2027-03-31",
-      "repeticoes": 1,
-      "prioridade": -1,
-      "encontradaEm": "2026-10-22",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6962,7 +6852,7 @@
       "repeticoes": 1,
       "prioridade": -2,
       "encontradaEm": "2026-12-02",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -6991,7 +6881,7 @@
       "repeticoes": 2,
       "prioridade": -2,
       "encontradaEm": "2026-11-30",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -7022,7 +6912,7 @@
       "repeticoes": 1,
       "prioridade": -2,
       "encontradaEm": "2026-11-23",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
     },
     {
@@ -7048,8 +6938,64 @@
       "repeticoes": 1,
       "prioridade": -2,
       "encontradaEm": "2026-11-18",
-      "verificadaEm": "2026-12-05",
+      "verificadaEm": "2026-12-06",
       "status": "aberta"
+    },
+    {
+      "id": "remotar-174450",
+      "titulo": "Desenvolvedor PHP/Laravel I",
+      "empresa": "NAVA",
+      "area": "Back-end",
+      "nivel": "Júnior",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "PHP",
+        "Laravel"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174450",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-01",
+      "repeticoes": 1,
+      "prioridade": 5,
+      "encontradaEm": "2026-12-02",
+      "verificadaEm": "2026-12-05",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-06"
+    },
+    {
+      "id": "remotar-174443",
+      "titulo": "Desenvolvedor Fullstack Pleno",
+      "empresa": "Mblabs",
+      "area": "Full-stack",
+      "nivel": "Pleno",
+      "regime": "Não informado",
+      "modelo": "Remoto",
+      "local": "Remoto (Brasil)",
+      "stack": [
+        "React",
+        "Java",
+        "Spring",
+        "SQL",
+        "MongoDB",
+        "AWS",
+        "Git",
+        "Testes"
+      ],
+      "requisitos": [],
+      "salario": "",
+      "link": "https://remotar.com.br/job/174443",
+      "fonte": "Remotar",
+      "publicadaEm": "2026-12-01",
+      "repeticoes": 1,
+      "prioridade": 2,
+      "encontradaEm": "2026-12-02",
+      "verificadaEm": "2026-12-05",
+      "status": "encerrada",
+      "encerradaEm": "2026-12-06"
     },
     {
       "id": "remotar-174363",
@@ -19050,217 +18996,6 @@
       "verificadaEm": "2026-11-21",
       "status": "encerrada",
       "encerradaEm": "2026-11-22"
-    },
-    {
-      "id": "remotar-172460",
-      "titulo": "Frontend Developer Sênior",
-      "empresa": "cVortex",
-      "area": "Front-end",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "GraphQL"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/172460",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-19",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "remotar-172458",
-      "titulo": "Full Stack Engineer Sênior",
-      "empresa": "cVortex",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "PJ",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Java",
-        "Spring"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/172458",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-19",
-      "repeticoes": 1,
-      "prioridade": 3,
-      "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "remotar-172329",
-      "titulo": "Software Engineer III (Frontend)",
-      "empresa": "Frete.com",
-      "area": "Front-end",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "React"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://remotar.com.br/job/172329",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-19",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-19",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "remotar-172444",
-      "titulo": "Engenheiro(a) de Inteligência Artificial Sênior",
-      "empresa": "Petlove",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Python",
-        "SQL",
-        "AWS"
-      ],
-      "requisitos": [
-        "Ensino superior completo em Ciência da Computação, Engenharia de Software, Sistemas de Informação ou áreas correlatas.",
-        "Experiência sólida em desenvolvimento de software com Python, preferencialmente em aplicações de inteligência artificial em produção.",
-        "Experiência prática com desenvolvimento de soluções utilizando modelos de linguagem (LLMs), especialmente OpenAI e/ou Anthropic.",
-        "Conhecimento de frameworks para construção de agentes inteligentes, como LangChain, LangGraph ou tecnologias equivalentes.",
-        "Experiência no desenvolvimento e integração de APIs e serviços para aplicações de IA.",
-        "Vivência no desenvolvimento de chatbots, assistentes virtuais ou soluções conversacionais voltadas ao atendimento de clientes.",
-        "Conhecimento de técnicas de avaliação de aplicações conversacionais, qualidade de respostas e monitoramento de modelos de linguagem.",
-        "Experiência com arquitetura, escalabilidade e integração de sistemas."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/172444",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-19",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "remotar-172443",
-      "titulo": "Dev Backend Sênior",
-      "empresa": "Petlove",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Remoto (Brasil)",
-      "stack": [
-        "Vue",
-        "JavaScript",
-        "PHP",
-        "Laravel",
-        "SQL",
-        "Docker",
-        "AWS",
-        "Testes"
-      ],
-      "requisitos": [
-        "Experiência sólida com desenvolvimento backend utilizando PHP e Laravel em ambiente de produção.",
-        "Experiência com desenvolvimento e manutenção de APIs e aplicações escaláveis.",
-        "Conhecimento de desenvolvimento frontend com Vue.js, preferencialmente Vue 2 e/ou Vue 3.",
-        "Experiência com bancos de dados relacionais e otimização de consultas.",
-        "Conhecimento de arquitetura de software e boas práticas de desenvolvimento.",
-        "Vivência com ambientes cloud, especialmente AWS ou GCP.",
-        "Conhecimento de mensageria, preferencialmente AWS SNS e SQS.",
-        "Experiência com Docker e ferramentas de monitoramento e observabilidade."
-      ],
-      "salario": "",
-      "link": "https://remotar.com.br/job/172443",
-      "fonte": "Remotar",
-      "publicadaEm": "2026-11-19",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-20",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "gupy-12875171",
-      "titulo": "Desenvolvedor Python Sênior (Foco em IA)",
-      "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
-      "area": "Back-end",
-      "nivel": "Sênior",
-      "regime": "CLT",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "Python"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI4NzUxNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-12",
-      "prazo": "2026-11-20",
-      "repeticoes": 1,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-12",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
-    },
-    {
-      "id": "gupy-12796646",
-      "titulo": "PESSOA DESENVOLVEDORA FULL STACK .NET SÊNIOR",
-      "empresa": "B2e Group",
-      "area": "Full-stack",
-      "nivel": "Sênior",
-      "regime": "Não informado",
-      "modelo": "Remoto",
-      "local": "Brasil",
-      "stack": [
-        "React",
-        "Angular",
-        "TypeScript",
-        "JavaScript",
-        "HTML/CSS",
-        "Node.js",
-        "Java",
-        ".NET"
-      ],
-      "requisitos": [],
-      "salario": "",
-      "link": "https://b2egroup.gupy.io/job/eyJqb2JJZCI6MTI3OTY2NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-      "fonte": "Gupy",
-      "publicadaEm": "2026-11-04",
-      "prazo": "2026-11-20",
-      "repeticoes": 2,
-      "prioridade": 1,
-      "encontradaEm": "2026-11-05",
-      "verificadaEm": "2026-11-20",
-      "status": "encerrada",
-      "encerradaEm": "2026-11-21"
     }
   ]
 }
