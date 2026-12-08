@@ -1,63 +1,83 @@
-# Radar de vagas · 07/12/2026
+# Radar de vagas · 08/12/2026
 
-25 vagas novas · 26 encerradas · 237 abertas no total
+35 vagas novas · 37 encerradas · 230 abertas no total
 
 ## Front-end
 
-- **Three.js Front End Engineer** · Bask Health · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/175349
-- **Desenvolvedor Front-end e Mobile Flutter Sênior** · Peers Solutions · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175358
-- **Senior Frontend Engineer, Patient Experience & Intakes** · Bask Health · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175322
+- **Desenvolvedor (a)  Front-End Pleno** · Technomar Engenharia · Pleno · PJ · Híbrido  
+  https://technomar.gupy.io/job/eyJqb2JJZCI6MTMwMDM4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Senior Frontend Engineer, EMR & Clinical Workflows** · Bask Health · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175565
+- **Senior Frontend Engineer, Sites & Studio** · Bask Health · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175561
 
 ## Full-stack
 
-- **Software Engineer, Early Career** · Bask Health · Júnior · Freela · Remoto  
-  https://remotar.com.br/job/175333
-- **Desenvolvedor Full Stack Pleno** · VERO BY ORIGO · Pleno · PJ · Remoto  
-  https://vaga-ja.com/vagas/vero-by-origo/desenvolvedor-full-stack-pleno-1?jobBoardSource=gupy_portal
-- **Desenvolvedor(a) Fullstack Pleno — Produto, IA e Automações** · ValidareMED · Pleno · PJ ou Freela · Remoto  
-  https://vaga-ja.com/vagas/telemed-academy/desenvolvedora-fullstack-pleno-produto-ia-e-automacoes?jobBoardSource=gupy_portal
-- **Arctron Software - Desenvolvedor Fullstack Sênior (PHP/Laravel/Symfony/React) - Presencial na Barra da Tijuca ou Remoto** · Barra da Tijuca ou Remoto · Sênior · PJ · Remoto  
-  https://github.com/phpdevbr/vagas/issues/1336
-- **Desenvolvedor Full Stack Sênior** · VERO BY ORIGO · Sênior · PJ · Remoto  
-  https://vaga-ja.com/vagas/vero-by-origo/desenvolvedor-full-stack-senior?jobBoardSource=gupy_portal
-- **Desenvolvedor Fullstack React Web & Mobile Sênior** · ICON Solutions do Brasil · Sênior · PJ · Remoto  
-  https://remotar.com.br/job/175335
-- **Pessoa Desenvolvedora Full Stack Pleno** · Aurum Software · Pleno · CLT · Remoto  
-  https://remotar.com.br/job/170551
-- **Senior Full Stack Developer (Python + React), Brazil** · CI&T · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175347
-- **Pessoa Desenvolvedora Fullstack Java/Kotlin e React - Especialista I** · Grupo Boticário · Especialista · CLT · Remoto  
-  https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5Njk5OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Desenvolvedor(a) Full Stack** · PYXYS Inteligência Digital · Não informado · PJ · Remoto  
+  https://remotar.com.br/job/175535
+- **Desenvolvedor SAP Full Stack / Integrações Sênior** · Almaviva Solutions · Sênior · CLT ou PJ · Remoto  
+  https://almavivasolutions.gupy.io/job/eyJqb2JJZCI6MTI5OTc5NjYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Desenvolvedor Fullstack Java / Angular** · Insi · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/175590
+- **Desenvolvedor Full Stack** · Jump · Pleno · Não informado · Remoto  
+  https://remotar.com.br/job/175421
+- **Desenvolvedor Full Stack Pleno/Sênior** · Geekhunter · Pleno/Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175581
+- **Senior Full Stack Product Engineer, Merchant Platform** · Bask Health · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175556
+- **Desenvolvedor(a) Full Stack Java EE / Angular - Senior** · Geekhunter · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175550
+- **Desenvolvedor(a) de Software Full Stack Sênior** · Geekhunter · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175545
+- **Senior Fullstack Engineer** · Kake · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175467
 
 ## Back-end
 
-- **DESENVOLVEDOR BACK-END** · Leve Saúde · Não informado · PJ · Remoto  
-  https://levesaude.gupy.io/job/eyJqb2JJZCI6MTI5Njg1NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
-- **Desenvolvedor Node.js** · Grupo Supero · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/175373
-- **Software Engineer, AI Platform** · Bask Health · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/175352
-- **DESENVOLVEDOR SR - Back-end, Plataforma e Guardrails** · Stefanini Group · Sênior · CLT · Remoto  
-  https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
-- **Desenvolvedor Backend Sênior - NodeJS/Java/Python** · Deliver IT · Sênior · CLT · Remoto  
-  https://deliverit.gupy.io/job/eyJqb2JJZCI6MTI5OTk4MDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
-- **Desenvolvedor BackEnd Java Sênior** · Peers Solutions · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175376
-- **Desenvolvimento .NET Sênior - IA** · mazzatech · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175367
-- **AI Search Engineer** · SearchApi · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175345
-- **Senior Backend Engineer (Ingeniero Backend Senior) - Remote First** · Clara · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175324
-- **Desenvolvedor Backend Python Sênior** · mazzatech · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175305
-- **Desenvolvedor Elixir Sênior** · Premiersoft · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/175300
-- **Pessoa Desenvolvedora BackEnd C# Especialista I (Tech Demanda e Operações)** · Grupo Boticário · Especialista · CLT · Remoto  
-  https://grupoboticario.gupy.io/job/eyJqb2JJZCI6MTI5ODkyOTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
-- **Staff Engineer** · Akad Seguros · Sênior/Especialista · Não informado · Remoto  
-  https://remotar.com.br/job/175368
+- **Desenvolvedor Backend Júnior** · Digisystem · Júnior · CLT · Remoto  
+  https://remotar.com.br/job/175537
+- **Desenvolvedor(a) Back-end Java Jr** · Estapar · Júnior · Não informado · Remoto  
+  https://remotar.com.br/job/175513
+- **Dev .NET Sênior - C# | Microsserviços | Azure** · Spread Tecnologia · Sênior · PJ · Remoto  
+  https://remotar.com.br/job/175630
+- **Pessoa Desenvolvedora BackEnd Java Sênior** · Zallpy Digital · Sênior · CLT ou PJ · Remoto  
+  https://remotar.com.br/job/175525
+- **Desenvolvedor de IA Agêntica** · Tessa Talent · Sênior · PJ · Remoto  
+  https://remotar.com.br/job/175484
+- **ERP Platforms Engineer** · Dexian Brasil · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/175536
+- **Arquiteta de Software** · Way2 · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/175408
+- **Senior Backend Engineer (Kotlin): Real-Time Market Data, AI-Native - Scanz** · Scanz · Sênior · Não informado · Remoto  
+  https://github.com/backend-br/vagas/issues/12506
+- **Senior APIs and Integration Developer** · EPAM · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175555
+- **Desenvolvedor Camunda Sênior** · Geekhunter · Sênior · CLT · Remoto  
+  https://remotar.com.br/job/175554
+- **Senior Platform Engineer, APIs & Workflow Automation** · Bask Health · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175549
+- **Desenvolvedor linguagem única (JAVA EE) Sênior** · Lyncas · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175533
+- **Desenvolvedora Go Sênior** · Extractta · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175523
+- **Desenvolvedor(a) Back-end Java Sênior - Débitos Veiculares** · Estapar · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175509
+- **Senior Developer .NET & IA** · Arkano · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175498
+- **Captcha Solver Engineer** · SearchApi · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175477
+- **Reverse Engineer** · SearchApi · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175476
+- **Senior Software Engineer** · Kake · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175466
+- **Engenheiro de Software Sênior** · Projeto 22 · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/175464
+- **Desenvolvedor Backend I - Barueri/SP** · CARDWAY · Não informado · CLT · Híbrido  
+  https://cardway.gupy.io/job/eyJqb2JJZCI6MTI5NzYyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Lead ServiceNow Developer** · Insight Global · Especialista · Não informado · Remoto  
+  https://remotar.com.br/job/175481
+- **Desenvolvedor Backend .NET Pleno** · VENHA SER #SANGUELARANJA 🧡🚀 · Pleno · CLT · Híbrido  
+  https://fcamara.gupy.io/job/eyJqb2JJZCI6MTI5NTMyMTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Lead APIs and Integration Developer** · EPAM · Sênior/Especialista · Não informado · Remoto  
+  https://remotar.com.br/job/175559
 
