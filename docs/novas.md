@@ -1,6 +1,6 @@
 # Radar de vagas · 12/12/2026
 
-23 vagas novas · 31 encerradas · 209 abertas no total
+2 vagas novas · 4 encerradas · 207 abertas no total
 
 ## Front-end
 
@@ -15,8 +15,6 @@
   https://remotar.com.br/job/176300
 - **22793-Desenvolvedor Java - Full Stack** · Hitss Brasil · Não informado · CLT · Remoto  
   https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI5NDgyNDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
-- **Desenvolvedor Full Stack Java** · Hitss Brasil · Pleno · CLT · Remoto  
-  https://remotar.com.br/job/176366
 - **C# Full-Stack Developer** · Air Company · Sênior · CLT · Remoto  
   https://remotar.com.br/job/176395
 - **Analista Desenvolvedor Sênior (Java / Angular / Spring Boot)** · Spread Tecnologia · Sênior · CLT · Remoto  
@@ -25,6 +23,8 @@
   https://remotar.com.br/job/176323
 - **Software Engineer III** · ClassPass · Sênior · Não informado · Remoto  
   https://remotar.com.br/job/176318
+- **Staff Software Engineer - Integrations** · Telepatia · Especialista · Não informado · Remoto  
+  https://remotar.com.br/job/176433
 - **Desenvolvedor(a) Fullstack Pleno** · Youse Seguros · Pleno · CLT · Híbrido  
   https://vagas-youse.gupy.io/job/eyJqb2JJZCI6MTMwMjE0MDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
 
@@ -36,6 +36,8 @@
   https://remotar.com.br/job/176386
 - **Pessoa Desenvolvedora Backend Java Senior** · Zallpy Digital · Sênior · CLT ou PJ · Remoto  
   https://remotar.com.br/job/176303
+- **P2P Node.js Engineer - Holepunch (100% Remote, Worldwide)** · Tether Operations Limited · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/176430
 - **ANALISTA  DESENVOLVEDOR JAVA PL** · Globalweb · Pleno · CLT · Remoto  
   https://sejaglobalweb.gupy.io/job/eyJqb2JJZCI6MTI5Njg1MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
 - **DevSecOps** · HCLTech · Não informado · Não informado · Remoto  
