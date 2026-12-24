@@ -1,89 +1,65 @@
-# Radar de vagas · 23/12/2026
+# Radar de vagas · 24/12/2026
 
-38 vagas novas · 76 encerradas · 199 abertas no total
+26 vagas novas · 26 encerradas · 200 abertas no total
 
 ## Front-end
 
-- **Work From Home ServiceNow Developer 2 / Ref. 0289E** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177819
-- **Work From Home Frontend Engineer (React, TypeScript)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177773
-- **Work From Home Front-End Developer (Vue.js & Shopify)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177772
-- **CMS Developer (WordPress & SEO) - Remote Work** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177740
-- **Frontend Engineer** · micro1 · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177705
+- **Desenvolvedor(a) Front-end - Customização** · Incentivar · Pleno · PJ · Remoto  
+  https://incentivar.gupy.io/job/eyJqb2JJZCI6MTMwNzMyNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
 
 ## Full-stack
 
-- **Work From Home Technical Support Engineer (Django & Vue.js) / Ref. 0288E** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177838
-- **Desenvolvedor Full-Stack** · Shape Digital · Não informado · CLT · Remoto  
-  https://remotar.com.br/job/177832
-- **Work From Home Full-Stack Web Developer (PostgreSQL, JavaScript)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177788
-- **Work From Home Full-Stack Engineer (TypeScript, React, Python)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177787
-- **Work From Home Full Stack Developer (Vue.js & NestJS)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177779
-- **Full Stack Developer** · micro1 · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177706
-- **Desenvolvedor(a) Full Stack Pleno (.NET | React ou Angular)** · Framework · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/177647
-- **Desenvolvedor Full Stack Pleno (Java + Angular)** · Mblabs · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/177644
-- **FullStack Developer (Java 6 + React/Angular) - Pleno** · Vem ser GX2 · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/177611
-- **Desenvolvedor Full Stack Sênior** · Dataside · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/177715
-- **Desenvolvedor Full Stack Sênior (Java + Angular)** · Mblabs · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/177637
-- **Software Engineer III** · Dock · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/177636
-- **FullStack Developer (Java 6 + React/Angular) Sênior** · Vem ser GX2 · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/177619
-- **Desenvolvedor(a) Full Stack Sênior (Híbrido - SP)** · PENSEAVANTI · Sênior · CLT · Híbrido  
-  https://avanti.gupy.io/job/eyJqb2JJZCI6MTMwNjY4ODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Software Developer Fullstack Jr** · AVANTTi · Júnior · Não informado · Remoto  
+  https://remotar.com.br/job/177938
+- **Programador Full Stack PL (Python + React)** · Vagas 3S Checkout · Pleno · CLT · Remoto  
+  https://e-deploy.gupy.io/job/eyJqb2JJZCI6MTMwNzMxNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Programador Full Stack PL (Python + React)** · Vagas E-Deploy · Pleno · CLT · Remoto  
+  https://remotar.com.br/job/177988
+- **PESSOA DESENVOLVEDORA SÊNIOR (FULL-STACK)** · Quality Digital · Sênior · CLT · Remoto  
+  https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNjkxNjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Analytics Engineer - Campaign Intelligence [Ads]** · VTEX · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178008
+- **Work From Home Senior Full Stack Engineer (React & Python) / Ref. 0071E** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177863
 
 ## Back-end
 
-- **Work From Home SDET (Python)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177867
-- **Work From Home Ruby on Rails Engineer (Elasticsearch)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177850
-- **Work From Home Technical SEO Developer / Ref. 0028E** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177837
-- **Work From Home Software Architect (Node.js, AWS) / Ref. 0879E** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177831
-- **Work From Home Sitecore Developer / Ref. 0131E** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177827
-- **Work From Home MLOps Engineer (Kubernetes)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177806
-- **Work From Home Mid-Level Cloud Engineer (GCP, Terraform)** · BairesDev · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/177804
-- **Work From Home Java Software Engineer (Spring Boot)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177796
-- **Work From Home Integration Engineer (Kafka & TypeScript)** · BairesDev · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177791
-- **Desenvolvedor Java Pleno** · Programmers - AI, Data & Software · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/177731
-- **Backend Engineer** · micro1 · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177708
-- **Software Developer** · micro1 · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/177707
-- **Senior AI Application Engineer** · Hand Talk · Sênior · CLT · Remoto  
-  https://remotar.com.br/job/177737
-- **Senior Automation and Integration Engineer II** · Hand Talk · Sênior · CLT · Remoto  
-  https://remotar.com.br/job/177736
-- **Desenvolvedor de Sistemas Sênior** · Grupo Fácil · Sênior · CLT · Remoto  
-  https://remotar.com.br/job/177670
-- **Senior .NET Developer** · CI&T · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/177026
-- **Desenvolvedor Backend Java/Python Sênior - Integrações WhatsApp** · NAVA · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/174128
-- **Work From Home Golang Technical Lead (Financial Platforms)** · BairesDev · Especialista · Não informado · Remoto  
-  https://remotar.com.br/job/177789
-- **Data Engineering Technical Lead (Python, AWS) - Remote Work** · BairesDev · Especialista · Não informado · Remoto  
-  https://remotar.com.br/job/177749
+- **Desenvolvedor(a) Back-end - Segurança** · Incentivar · Pleno · PJ · Remoto  
+  https://incentivar.gupy.io/job/eyJqb2JJZCI6MTMwNzMzNzgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Desenvolvedor(a) Back-end - Customização** · Incentivar · Pleno · PJ · Remoto  
+  https://incentivar.gupy.io/job/eyJqb2JJZCI6MTMwNzMwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Desenvolvedor CRM Dynamics Senior** · MTP Métodos e Tecnologia · Sênior · PJ · Remoto  
+  https://remotar.com.br/job/177930
+- **Desenvolvedor(a) de Sistemas Backend - Sênior** · ICON Solutions do Brasil · Sênior · PJ · Remoto  
+  https://remotar.com.br/job/177913
+- **Desenvolvedor Groovy | Navis N4** · Lyncas · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/177940
+- **13070413 - PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)** · Quality Digital · Sênior · CLT · Remoto  
+  https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTMwNzA0MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Senior Software Engineer** · Hand Talk · Sênior · CLT · Remoto  
+  https://remotar.com.br/job/177986
+- **Engenharia de Software SR** · Sicredi · Sênior · CLT · Remoto  
+  https://remotar.com.br/job/177979
+- **Desenvolvedor .Net Sênior** · KPMG · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177956
+- **Engenheiro(a) de Software Sênior – Back-end Python + IA** · Lyncas · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177951
+- **Software Engineer Sênior** · Deal Group · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177934
+- **Líder Técnico de Desenvolvimento Java e Arquitetura de Sistemas** · ICON Solutions do Brasil · Sênior/Especialista · PJ · Remoto  
+  https://remotar.com.br/job/177905
+- **Work From Home Senior DevSecOps Engineer** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177900
+- **Work From Home Senior Sitecore .NET Developer / Ref. 0131E** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177890
+- **Work From Home Senior Sitecore Developer / Ref. 0131E** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177893
+- **Work From Home Senior Technical SEO Developer / Ref. 0028E** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177894
+- **Work From Home Senior Cloud Engineer (GCP, Terraform)** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177891
+- **Work From Home Senior Backend Engineer (Python & Kafka)** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177885
+- **Work From Home Semi Senior Cloud Engineer (GCP, Terraform)** · BairesDev · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/177879
 
