@@ -1,47 +1,54 @@
-# Radar de vagas · 28/12/2026
+# Radar de vagas · 29/12/2026
 
-17 vagas novas · 21 encerradas · 189 abertas no total
-
-## Front-end
-
-- **Pessoa Desenvolvedora Front-end Angular** · MJV · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/178046
+22 vagas novas · 16 encerradas · 187 abertas no total
 
 ## Full-stack
 
-- **Desenvolvedor Full Stack Pleno (.NET e React)** · 7COMm - People and tech to transform · Pleno · PJ · Remoto  
-  https://remotar.com.br/job/178040
-- **SR FullStack Node.js/React** · Zallpy Digital · Sênior · CLT ou PJ · Remoto  
-  https://remotar.com.br/job/178031
-- **Fullstack Engineer** · Pasito · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/178098
-- **Software Engineer** · Pasito · Não informado · Não informado · Remoto  
-  https://remotar.com.br/job/178096
-- **Tech Lead Node.js/React** · Zallpy Digital · Especialista · CLT ou PJ · Remoto  
-  https://remotar.com.br/job/178057
-- **Pessoa desenvolvedora Fullstack Sênior** · VENHA SER #SANGUELARANJA 🧡🚀 · Sênior · CLT · Remoto  
-  https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNzc3NjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Desenvolvedor Fullstack Java/Angular - Pleno** · SBM TECHNOLOGY LTDA · Pleno · PJ · Remoto  
+  https://remotar.com.br/job/178141
+- **Pessoa Desenvolvedora FullStack Sênior - Automações** · MadeinWeb · Pleno/Sênior · PJ · Remoto  
+  https://remotar.com.br/job/178125
+- **Desenvolvedor Fullstack (Time de Produto)** · Contajá Contabilidade Online · Não informado · CLT · Remoto  
+  https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTMwODE1NTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal
+- **Pessoa Desenvolvedora FullStack Pleno** · AMcom · Pleno · Não informado · Remoto  
+  https://remotar.com.br/job/178176
+- **Product Engineer (PM)** · Search Atlas · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/178172
+- **SEO Automation Engineer** · Search Atlas · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/178171
+- **Software Engineer II (Brazil)** · Sezzle · Pleno · Não informado · Remoto  
+  https://remotar.com.br/job/178103
+- **Master Full Stack AI Engineer** · CI&T · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178192
+- **Senior SDET (Full Stack & Salesforce)** · CI&T · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178190
+- **Pessoa Desenvolvedora Fullstack Sênior** · Grupo FCamara · Sênior · CLT · Remoto  
+  https://remotar.com.br/job/178154
+- **Senior Mobile Full-Stack Developer** · Reply · Sênior · CLT · Remoto  
+  https://remotar.com.br/job/178146
+- **Tech Lead Node.js/React** · Zallpy Digital · Especialista · CLT · Remoto  
+  https://remotar.com.br/job/178039
 
 ## Back-end
 
-- **Senior Back-end Engineer Python** · Zallpy Digital · Sênior · CLT ou PJ · Remoto  
-  https://remotar.com.br/job/178035
-- **Pessoa Desenvolvedora Back-end Java Sênior** · Zallpy Digital · Sênior · CLT ou PJ · Remoto  
-  https://remotar.com.br/job/178033
-- **Desenvolvedor Pleno - Golang** · LWSA · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/178063
-- **Desenvolvedor IA Sênior** · South System · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178102
-- **Senior Backend Engineer (Golang)** · Kake · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178093
-- **Mathematician, AI Trainer (Python)** · Kake · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178092
-- **Backend Software Engineer Sênior** · Memed · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178069
-- **Pessoa Desenvolvedora Back-End - Sustentação (.Net)** · MJV · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178068
-- **Pessoa Desenvolvedora Sênior (Back-End)** · Quality Digital · Sênior · CLT · Remoto  
-  https://remotar.com.br/job/177976
-- **Staff Backend Engineer** · Memed · Especialista · Não informado · Remoto  
-  https://remotar.com.br/job/178074
+- **Desenvolvedor Java Pleno** · Programmers - AI, Data & Software · Pleno · Não informado · Remoto  
+  https://remotar.com.br/job/178162
+- **Desenvolvedor .NET C# Pleno com Inglês** · Programmers - AI, Data & Software · Pleno · Não informado · Remoto  
+  https://remotar.com.br/job/178160
+- **Software Engineer - Cloud Platforms & Data Engineering** · BRQ · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/178150
+- **Python Backend Developer** · Oowlish · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/178105
+- **Developer .NET Master** · CI&T · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178193
+- **Software Engineer Sênior - Integrations** · BRQ · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178180
+- **Engenheiro de AI Sênior** · Programmers - AI, Data & Software · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178163
+- **Senior MLOps Engineer** · Proxify · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178104
+- **Arquiteto Software Especialista** · Grupo FCamara · Especialista · Freela · Remoto  
+  https://remotar.com.br/job/178153
+- **Specialist (Tech Lead), .NET Developer** · CI&T · Sênior/Especialista · Não informado · Remoto  
+  https://remotar.com.br/job/178189
 
