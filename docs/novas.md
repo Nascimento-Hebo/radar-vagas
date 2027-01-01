@@ -1,41 +1,18 @@
-# Radar de vagas · 31/12/2026
+# Radar de vagas · 01/01/2027
 
-14 vagas novas · 7 encerradas · 208 abertas no total
-
-## Front-end
-
-- **Analista WordPress Acessibilidade Digital** · Agtech Soluções em TI · Não informado · PJ · Remoto  
-  https://remotar.com.br/job/178470
-- **Lead Software Engineer – Angular / AWS** · Deel · Especialista · Não informado · Remoto  
-  https://remotar.com.br/job/178544
+4 vagas novas · 4 encerradas · 208 abertas no total
 
 ## Full-stack
 
-- **Desenvolvedor(a) Full Stack Pleno (.NET/Python)** · Deloitte · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/178495
-- **Senior Full Stack Developer (Angular / NestJS)** · Deel · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178546
-- **Senior Data Scientist, Full Stack** · TRM Labs · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178527
-- **Desenvolvedor(a) Sênior | IA Generativa** · DOT Digital Group · Sênior · CLT · Remoto  
-  https://remotar.com.br/job/178491
+- **Product Engineer (AI Driven)** · AE Studio · Não informado · Não informado · Remoto  
+  https://remotar.com.br/job/178575
+- **Desenvolvedor Full Stack (Java/Angular) Sênior** · Develcode · Sênior · CLT · Remoto  
+  https://remotar.com.br/job/178582
 
 ## Back-end
 
-- **Analista de Qualidade de Software II** · Insi · Pleno · Não informado · Remoto  
-  https://remotar.com.br/job/178517
-- **Analista Desenvolvedor (Kotlin)** · Hitss Brasil · Não informado · CLT · Remoto  
-  https://remotar.com.br/job/178482
-- **Desenvolvedor(a)  JAVA Sênior** · South System · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178564
-- **Senior Python Engineer** · EPAM · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178533
-- **Pessoa Engenheira: Backend (Java) e Arquitetura** · Viceri · Sênior · CLT · Remoto  
-  https://remotar.com.br/job/178514
-- **Desenvolvedor(a) Sênior - IA Generativa** · DOT Group · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178492
-- **Arquiteto de Software Sênior** · Grupo FCamara · Sênior · Freela · Remoto  
-  https://remotar.com.br/job/178483
-- **Pessoa Desenvolvedora Back-end (.Net)** · MJV · Sênior · Não informado · Remoto  
-  https://remotar.com.br/job/178467
+- **Mid-level SDET Engineer** · AgileEngine · Pleno · Não informado · Remoto  
+  https://remotar.com.br/job/178577
+- **Desenvolvedor(a) .NET | Backend e APIs** · Develcode · Sênior · Não informado · Remoto  
+  https://remotar.com.br/job/178581
 
